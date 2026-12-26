@@ -1,0 +1,7 @@
+# Keep the Windows launcher byte-exact: it is GBK-encoded with CRLF line endings.
+*.bat -text
+*.png binary
+*.ico binary
+*.jpg binary
+*.jpeg binary
+*.webp binary

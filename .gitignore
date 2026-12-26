@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Runtime data: personal library database, thumbnails, browser profile, logs & backups
+/data/
+_videos_dump.json
+_tmp*/
+*.bak
+*.bak-*
+
+# WorkBuddy canvas sidecar files & generated previews (may contain personal covers)
+*.miora
+assets/icon_candidates/
+assets/preview_*.png
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,9902 @@
+{
+ "version": 1,
+ "updated": "2026-12-24",
+ "note": "视频文件名角色→所属作品映射（人工整理，仅用于视频文件名匹配；虚拟歌手含初音未来及衍生角色统一归入 VOCALOID）",
+ "characters": [
+  {
+   "work": "VOCALOID",
+   "character": "初音未来",
+   "aliases": [
+    "初音未来",
+    "初音ミク",
+    "ミク",
+    "miku",
+    "hatsune miku",
+    "miku hatsune",
+    "はつねみく",
+    "雪初音",
+    "雪ミク",
+    "snow miku",
+    "樱初音",
+    "桜初音",
+    "sakura miku",
+    "赛车初音",
+    "レーシングミク",
+    "racing miku",
+    "ミクダヨー",
+    "mikudayo",
+    "はちゅねミク",
+    "はちゅね",
+    "初音未来fufu",
+    "初音fufu",
+    "つみ式ミク",
+    "つみミク",
+    "セーラーミク",
+    "ミクフェラ",
+    "ミクちゃん",
+    "ミクさん"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "镜音铃",
+   "aliases": [
+    "镜音铃",
+    "鏡音鈴",
+    "鏡音リン",
+    "镜音リン",
+    "リン",
+    "りんちゃん",
+    "kagamine rin",
+    "かがみねりん",
+    "rin"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "镜音连",
+   "aliases": [
+    "镜音连",
+    "鏡音連",
+    "鏡音レン",
+    "镜音レン",
+    "レン",
+    "kagamine len",
+    "かがみねれん",
+    "len"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "巡音流歌",
+   "aliases": [
+    "巡音流歌",
+    "巡音ルカ",
+    "巡音",
+    "ルカ",
+    "megurine luka",
+    "めぐりねるか",
+    "luka"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "meiko",
+   "aliases": [
+    "meiko",
+    "メイコ",
+    "めいこ",
+    "meiko sakine"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "kaito",
+   "aliases": [
+    "kaito",
+    "カイト",
+    "かいと",
+    "kaito vocaloid"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "GUMI",
+   "aliases": [
+    "gumi",
+    "グミ",
+    "megpoid",
+    "メグポイド",
+    "gumi megpoid"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "结月缘",
+   "aliases": [
+    "结月缘",
+    "結月ゆかり",
+    "結月縁",
+    "ゆかり",
+    "ユカリ",
+    "yuzuki yukari",
+    "yukari"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "弱音白",
+   "aliases": [
+    "弱音白",
+    "弱音ハク",
+    "弱音",
+    "ハク",
+    "yowane haku",
+    "haku yowane",
+    "haku"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "重音Teto",
+   "aliases": [
+    "重音テト",
+    "重音Teto",
+    "重音",
+    "テト",
+    "kasane teto",
+    "かさねてと",
+    "teto"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "亚北音留",
+   "aliases": [
+    "亚北音留",
+    "亞北ネル",
+    "亚北ネル",
+    "ネル",
+    "akita neru",
+    "neru"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "骸音シーエ",
+   "aliases": [
+    "骸音シーエ",
+    "骸音シェル",
+    "骸音",
+    "シーエ",
+    "karune shii",
+    "saine"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "雑音ミク",
+   "aliases": [
+    "雑音ミク",
+    "杂音ミク",
+    "杂音未来",
+    "zatsune miku",
+    "ざつねみく"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "呗音Uta",
+   "aliases": [
+    "呗音ウタ",
+    "唄音ウタ",
+    "呗音",
+    "唄音",
+    "デフォ子",
+    "defoko",
+    "呗音Uta"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "桃音Momo",
+   "aliases": [
+    "桃音モモ",
+    "桃音",
+    "momone momo",
+    "ももねもも"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "足立零",
+   "aliases": [
+    "足立レイ",
+    "足立零",
+    "足立",
+    "adachi rei"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "可不",
+   "aliases": [
+    "可不",
+    "kafu",
+    "カフ",
+    "かふ"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "星界",
+   "aliases": [
+    "星界",
+    "星界ちゃん",
+    "せかいちゃん",
+    "sekai(seibutsu)"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "裏命",
+   "aliases": [
+    "裏命",
+    "里命",
+    "rime",
+    "りめ",
+    "りめちゃん"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "知声",
+   "aliases": [
+    "知声",
+    "ちそう",
+    "chisou",
+    "ちそ"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "歌爱雪",
+   "aliases": [
+    "歌愛ユキ",
+    "歌爱雪",
+    "歌愛",
+    "歌爱",
+    "kaai yuki",
+    "かあいゆき"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "花隈千冬",
+   "aliases": [
+    "花隈千冬",
+    "花隈",
+    "ちふゆ",
+    "chifuyu"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "音街鳗",
+   "aliases": [
+    "音街ウナ",
+    "音街鳗",
+    "音街",
+    "otamachi una",
+    "おとまちうな"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "猫村伊吕波",
+   "aliases": [
+    "猫村いろは",
+    "猫村伊吕波",
+    "猫村",
+    "nekomura iroha",
+    "ねこむらいろは"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "波音律",
+   "aliases": [
+    "波音リツ",
+    "波音律",
+    "波音",
+    "namine ritsu",
+    "なみねりつ"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "洛天依",
+   "aliases": [
+    "洛天依",
+    "天依",
+    "luotianyi",
+    "tianyi",
+    "天依酱"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "言和",
+   "aliases": [
+    "言和",
+    "yanhe",
+    "言和ちゃん"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "乐正绫",
+   "aliases": [
+    "乐正绫",
+    "樂正綾",
+    "乐正綾",
+    "yuezheng ling"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "乐正龙牙",
+   "aliases": [
+    "乐正龙牙",
+    "樂正龍牙",
+    "yuezheng longya"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "星尘",
+   "aliases": [
+    "星尘",
+    "星塵",
+    "xingchen",
+    "星尘infinity",
+    "星尘minus"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "心华",
+   "aliases": [
+    "心华",
+    "心華",
+    "xinhua"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "墨清弦",
+   "aliases": [
+    "墨清弦",
+    "mo qingxian",
+    "moqingxian"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "徵羽摩柯",
+   "aliases": [
+    "徵羽摩柯",
+    "征羽摩柯",
+    "zhiyu moke",
+    "zhiyu moko"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "赤羽",
+   "aliases": [
+    "赤羽",
+    "chi yu",
+    "chiyu"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "诗岸",
+   "aliases": [
+    "诗岸",
+    "詩岸",
+    "shian"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "海伊",
+   "aliases": [
+    "海伊",
+    "haiyi"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "苍穹",
+   "aliases": [
+    "苍穹",
+    "蒼穹",
+    "cangqiong"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "神威乐步",
+   "aliases": [
+    "神威がくぽ",
+    "神威乐步",
+    "神威茄子",
+    "がくぽ",
+    "gackpo",
+    "gakupo",
+    "かみがくぽ"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "冰山清辉",
+   "aliases": [
+    "冰山キヨテル",
+    "冰山清辉",
+    "キヨテル",
+    "kiyoteru"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "兔眠Rion",
+   "aliases": [
+    "兎眠りおん",
+    "兔眠りおん",
+    "兔眠",
+    "とねりおん",
+    "tone rion"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "东北俊子",
+   "aliases": [
+    "東北ずん子",
+    "东北俊子",
+    "ずん子",
+    "zunko",
+    "ずんこ"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "ずんだもん",
+   "aliases": [
+    "ずんだもん",
+    "zundamon",
+    "俊达萌",
+    "毛豆泥"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "绁星灯",
+   "aliases": [
+    "紲星あかり",
+    "绁星灯",
+    "紲星",
+    "kizuna akari",
+    "きずなあかり"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "东北切蒲英",
+   "aliases": [
+    "東北きりたん",
+    "东北切蒲英",
+    "きりたん",
+    "kiritan"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "琴叶茜",
+   "aliases": [
+    "琴葉茜",
+    "琴叶茜",
+    "琴葉葵",
+    "琴叶葵",
+    "琴葉",
+    "琴叶",
+    "ことのはあかね",
+    "ことのはあおい"
+   ]
+  },
+  {
+   "work": "VOCALOID",
+   "character": "Kizuna AI",
+   "aliases": [
+    "绊爱",
+    "絆愛",
+    "kizuna ai",
+    "キズナアイ",
+    "キズナアイちゃん"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "gawr gura",
+   "aliases": [
+    "gawr gura",
+    "gura",
+    "がうる・ぐら",
+    "がうるぐら",
+    "噶呜·古拉",
+    "噶呜古拉",
+    "古拉",
+    "鲨鲨"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "宝钟玛琳",
+   "aliases": [
+    "宝钟玛琳",
+    "宝鐘マリン",
+    "宝鐘",
+    "マリン",
+    "houshou marine",
+    "ほうしょうまりん",
+    "marine",
+    "船長"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "星街彗星",
+   "aliases": [
+    "星街彗星",
+    "星街すいせい",
+    "すいせい",
+    "すいちゃん",
+    "hoshimachi suisei",
+    "suisei"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "兔田佩克拉",
+   "aliases": [
+    "兔田佩克拉",
+    "兎田ぺこら",
+    "兎田",
+    "ぺこら",
+    "ペコラ",
+    "usada pekora",
+    "pekora",
+    "peko"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "樱巫女",
+   "aliases": [
+    "樱巫女",
+    "櫻巫女",
+    "さくらみこ",
+    "桜ミコ",
+    "みこ",
+    "ミコ",
+    "sakura miko",
+    "miko"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "百鬼绫目",
+   "aliases": [
+    "百鬼绫目",
+    "百鬼あやめ",
+    "あやめ",
+    "アヤメ",
+    "nakiri ayame",
+    "ayame"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "紫咲诗音",
+   "aliases": [
+    "紫咲诗音",
+    "紫咲シオン",
+    "紫咲",
+    "murasaki shion",
+    "murasaki shion",
+    "shion",
+    "シオン"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "天音彼方",
+   "aliases": [
+    "天音彼方",
+    "天音かなた",
+    "かなた",
+    "amane kanata",
+    "kanata"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "sakamata chloe",
+   "aliases": [
+    "sakamata chloe",
+    "沙花叉クロヱ",
+    "沙花叉克萝伊",
+    "沙花叉",
+    "クロヱ",
+    "chloe"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "戌神沁音",
+   "aliases": [
+    "戌神沁音",
+    "戌神ころね",
+    "戌神",
+    "ころね",
+    "inugami korone",
+    "korone"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "凑阿库娅",
+   "aliases": [
+    "凑阿库娅",
+    "湊阿库娅",
+    "湊あくあ",
+    "みなとあくあ",
+    "minato aqua"
+   ],
+   "short_aliases": [
+    "aqua",
+    "アクア",
+    "阿库娅"
+   ],
+   "context": [
+    "hololive",
+    "ホロライブ",
+    "chloe",
+    "クロヱ",
+    "sakamata",
+    "沙花叉",
+    "kashokusei",
+    "minato",
+    "みなと",
+    "湊",
+    "凑"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "白上吹雪",
+   "aliases": [
+    "白上吹雪",
+    "白上フブキ",
+    "白上",
+    "shirakami fubuki",
+    "fubuki"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "大神澪",
+   "aliases": [
+    "大神澪",
+    "大神ミオ",
+    "大神",
+    "ookami mio"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "猫又小粥",
+   "aliases": [
+    "猫又小粥",
+    "猫又おかゆ",
+    "おかゆ",
+    "nekomata okayu",
+    "okayu"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "润羽露西娅",
+   "aliases": [
+    "润羽露西娅",
+    "潤羽るしあ",
+    "るしあ",
+    "uruha rushia",
+    "rushia"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "白银诺艾尔",
+   "aliases": [
+    "白银诺艾尔",
+    "白銀ノエル",
+    "しろがねのえる",
+    "shirogane noel"
+   ],
+   "short_aliases": [
+    "noel",
+    "ノエル"
+   ],
+   "context": [
+    "hololive",
+    "ホロライブ",
+    "marine",
+    "マリン",
+    "flare",
+    "フレア",
+    "watame",
+    "ぺこら",
+    "pekora",
+    "suisei",
+    "星街",
+    "かなた",
+    "kanata"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "不知火芙蕾雅",
+   "aliases": [
+    "不知火芙蕾雅",
+    "不知火フレア",
+    "フレア",
+    "shiranui flare"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "角卷绵芽",
+   "aliases": [
+    "角卷绵芽",
+    "角巻わため",
+    "わため",
+    "tsunomaki watame",
+    "watame"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "常暗永远",
+   "aliases": [
+    "常暗永远",
+    "常闇トワ",
+    "トワ",
+    "tokoyami towa",
+    "towa"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "姬森璐娜",
+   "aliases": [
+    "姬森璐娜",
+    "姫森ルーナ",
+    "ルーナ",
+    "himemori luna"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "雪花菈米",
+   "aliases": [
+    "雪花菈米",
+    "雪花ラミィ",
+    "ラミィ",
+    "yukihana lamy",
+    "lamy"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "狮白牡丹",
+   "aliases": [
+    "狮白牡丹",
+    "獅白ぼたん",
+    "ししろぼたん",
+    "shishiro botan"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "拉普拉斯·暗黑",
+   "aliases": [
+    "拉普拉斯·暗黑",
+    "ラプラス・ダークネス",
+    "ラプラス",
+    "laplus darknesss",
+    "laplus"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "鹰岭露依",
+   "aliases": [
+    "鹰岭露依",
+    "鷹嶺ルイ",
+    "鷹嶺",
+    "takane lui"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "博衣小夜璃",
+   "aliases": [
+    "博衣小夜璃",
+    "博衣こより",
+    "こより",
+    "hakui koyori",
+    "koyori"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "风真伊吕波",
+   "aliases": [
+    "风真伊吕波",
+    "風真いろは",
+    "風真",
+    "kazama iroha"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "characters": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+   ],
+   "aliases": [
+    "fuwamoco",
+    "フワモコ",
+    "fuwawa & mococo",
+    "fuwawa and mococo"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "Fuwawa Abyssgard",
+   "aliases": [
+    "Fuwawa",
+    "フワワ",
+    "fuwawa abyssgard"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "Mococo Abyssgard",
+   "aliases": [
+    "Mococo",
+    "モココ",
+    "mococo abyssgard"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "时乃空",
+   "aliases": [
+    "时乃空",
+    "時乃空",
+    "ときのそら",
+    "tokino sora",
+    "そら",
+    "sora"
+   ],
+   "short_aliases": [
+    "sora"
+   ],
+   "context": [
+    "hololive",
+    "ホロライブ",
+    "vtuber",
+    "holo",
+    "ロボ子",
+    "rosenthal",
+    "みこ",
+    "miko",
+    "suisei",
+    "星街"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "萝卜子",
+   "aliases": [
+    "ロボ子",
+    "ロボ子さん",
+    "roboco",
+    "roboco-san",
+    "robo子"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "赤井心",
+   "aliases": [
+    "赤井心",
+    "赤井はあと",
+    "haachama",
+    "haato",
+    "はあちゃま"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "夏色祭",
+   "aliases": [
+    "夏色祭",
+    "夏色まつり",
+    "まつり",
+    "natsuiro matsuri"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "大空昴",
+   "aliases": [
+    "大空昴",
+    "大空スバル",
+    "スバル",
+    "oozora subaru",
+    "subaru"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "夜空梅露",
+   "aliases": [
+    "夜空梅露",
+    "夜空メル",
+    "mel",
+    "yozora mel"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "莉泽·赫露艾斯塔",
+   "aliases": [
+    "莉泽·赫露艾斯塔",
+    "莉泽",
+    "リゼ・ヘルエスタ",
+    "リゼ",
+    "lize helesta",
+    "lize",
+    "皇女"
+   ],
+   "short_aliases": [
+    "皇女"
+   ],
+   "context": [
+    "さんばか",
+    "lz",
+    "リゼ",
+    "ヘルエスタ",
+    "lize",
+    "夜見",
+    "yorumi",
+    "yrm"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "夜见蕾娜",
+   "aliases": [
+    "夜见蕾娜",
+    "夜見れな",
+    "夜見",
+    "yorumi rena",
+    "yorumi",
+    "yrm",
+    "yrmrn"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "星川莎拉",
+   "aliases": [
+    "星川莎拉",
+    "星川サラ",
+    "星川",
+    "hoshikawa sara"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "戌亥床",
+   "aliases": [
+    "戌亥とこ",
+    "戌亥床",
+    "戌亥",
+    "inui toko",
+    "inui"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "月之美兔",
+   "aliases": [
+    "月之美兔",
+    "月ノ美兎",
+    "美兔",
+    "tsukino mito"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "笹木咲",
+   "aliases": [
+    "笹木咲",
+    "笹木",
+    "sasaki saku"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "本间向日葵",
+   "aliases": [
+    "本间向日葵",
+    "本間ひまわり",
+    "本间",
+    "honma himawari"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "椎名唯华",
+   "aliases": [
+    "椎名唯华",
+    "椎名唯華",
+    "椎名",
+    "shiina yuika"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "樋口枫",
+   "aliases": [
+    "樋口枫",
+    "樋口楓",
+    "樋口",
+    "higuchi kaede"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "静凛",
+   "aliases": [
+    "静凛",
+    "静凛",
+    "shizuka rin"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "物述有栖",
+   "aliases": [
+    "物述有栖",
+    "物述",
+    "mononobe arisu"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "龙胆尊",
+   "aliases": [
+    "龙胆尊",
+    "龍胆尊",
+    "龙胆",
+    "rindou mikoto"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "叶加濑冬雪",
+   "aliases": [
+    "叶加濑冬雪",
+    "葉加瀬冬雪",
+    "叶加濑",
+    "hakase fuyuki"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "白雪巴",
+   "aliases": [
+    "白雪巴",
+    "しらゆきとも",
+    "shirayuki tomo"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "健屋花那",
+   "aliases": [
+    "健屋花那",
+    "健屋",
+    "sukoya kana"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "铃原露露",
+   "aliases": [
+    "铃原露露",
+    "鈴原るる",
+    "铃原",
+    "suzuhara ruru",
+    "suzuhara lulu",
+    "lulu（にじさんじ）"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "安土桃",
+   "aliases": [
+    "安土桃",
+    "安土",
+    "azuchi momo"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "铃木胜",
+   "aliases": [
+    "铃木胜",
+    "鈴木勝",
+    "铃木",
+    "suzuki masa"
+   ]
+  },
+  {
+   "work": "彩虹社",
+   "character": "星川莎拉",
+   "aliases": [
+    "星川サラ"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "character": "AZKi",
+   "aliases": [
+    "AZKi",
+    "azki",
+    "アズキ"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "characters": [
+    "尾丸波尔卡"
+   ],
+   "aliases": [
+    "尾丸波尔卡",
+    "尾丸ポルカ",
+    "尾丸",
+    "omaru polka",
+    "omaru"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "characters": [
+    "猫又小粥",
+    "戌神沁音"
+   ],
+   "aliases": [
+    "おかころ",
+    "okakoro",
+    "oka koro"
+   ]
+  },
+  {
+   "work": "Hololive",
+   "characters": [
+    "星街彗星",
+    "樱巫女"
+   ],
+   "aliases": [
+    "micomet",
+    "miComet",
+    "ミコメット",
+    "みこめっと"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "甘雨",
+   "aliases": [
+    "甘雨",
+    "ganyu"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "胡桃",
+   "aliases": [
+    "胡桃",
+    "hu tao",
+    "hutao"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "莫娜",
+   "aliases": [
+    "莫娜",
+    "mona",
+    "モナ"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "芙宁娜",
+   "aliases": [
+    "芙宁娜",
+    "芙芙",
+    "フリーナ",
+    "furina",
+    "furina de fontaine"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "优菈",
+   "aliases": [
+    "优菈",
+    "優菈",
+    "ユーラ",
+    "eula"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "刻晴",
+   "aliases": [
+    "刻晴",
+    "keqing",
+    "こくせい"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "菲谢尔",
+   "aliases": [
+    "菲谢尔",
+    "菲謝爾",
+    "フィッシュル",
+    "fischl"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "芭芭拉",
+   "aliases": [
+    "芭芭拉",
+    "バーバラ",
+    "barbara"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "香菱",
+   "aliases": [
+    "香菱",
+    "シャンリン",
+    "xiangling"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "神里绫华",
+   "aliases": [
+    "神里绫华",
+    "神里綾華",
+    "神里",
+    "绫华",
+    "綾華",
+    "ayaka",
+    "kamisato ayaka"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "神里绫人",
+   "aliases": [
+    "神里绫人",
+    "神里綾人",
+    "绫人",
+    "ayato"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "妮露",
+   "aliases": [
+    "妮露",
+    "nilou",
+    "ニィロウ",
+    "ニロウ"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "纳西妲",
+   "aliases": [
+    "纳西妲",
+    "納西妲",
+    "nahida",
+    "ナヒーダ"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "可莉",
+   "aliases": [
+    "可莉",
+    "klee",
+    "クレー"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "荧",
+   "aliases": [
+    "荧",
+    "熒",
+    "lumine",
+    "ルミネ"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "空",
+   "aliases": [
+    "aether"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "八重神子",
+   "aliases": [
+    "八重神子",
+    "八重",
+    "やえみこ",
+    "yae miko",
+    "yaemiko",
+    "yae"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "雷电将军",
+   "aliases": [
+    "雷电将军",
+    "雷電将軍",
+    "雷神",
+    "巴尔",
+    "巴尔泽布",
+    "raiden shogun",
+    "raiden",
+    "らいでん"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "珊瑚宫心海",
+   "aliases": [
+    "珊瑚宫心海",
+    "心海",
+    "sangonomiya kokomi",
+    "kokomi"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "宵宫",
+   "aliases": [
+    "宵宫",
+    "宵宮",
+    "yoimiya",
+    "よいみや"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "申鹤",
+   "aliases": [
+    "申鹤",
+    "申鶴",
+    "shenhe"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "夜兰",
+   "aliases": [
+    "夜兰",
+    "夜蘭",
+    "yelan"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "凝光",
+   "aliases": [
+    "凝光",
+    "ningguang"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "北斗",
+   "aliases": [
+    "北斗",
+    "beidou"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "行秋",
+   "aliases": [
+    "行秋",
+    "xingqiu"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "重云",
+   "aliases": [
+    "重云",
+    "重雲",
+    "chongyun"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "班尼特",
+   "aliases": [
+    "班尼特",
+    "bennett"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "诺艾尔",
+   "aliases": [
+    "诺艾尔",
+    "諾艾爾",
+    "noelle"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "砂糖",
+   "aliases": [
+    "sucrose"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "迪奥娜",
+   "aliases": [
+    "迪奥娜",
+    "diona"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "罗莎莉亚",
+   "aliases": [
+    "罗莎莉亚",
+    "rosaria"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "烟绯",
+   "aliases": [
+    "烟绯",
+    "烟緋",
+    "yanfei"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "早柚",
+   "aliases": [
+    "早柚",
+    "sayu"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "五郎",
+   "aliases": [
+    "五郎",
+    "gorou"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "九条裟罗",
+   "aliases": [
+    "九条裟罗",
+    "九条裟羅",
+    "九条",
+    "kujou sara"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "荒泷一斗",
+   "aliases": [
+    "荒泷一斗",
+    "荒瀧一斗",
+    "一斗",
+    "itto",
+    "arataki itto"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "久岐忍",
+   "aliases": [
+    "久岐忍",
+    "kuki shinobu",
+    "kuki"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "鹿野院平藏",
+   "aliases": [
+    "鹿野院平藏",
+    "平藏",
+    "heizou"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "提纳里",
+   "aliases": [
+    "提纳里",
+    "提納里",
+    "tighnari"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "柯莱",
+   "aliases": [
+    "柯莱",
+    "柯萊",
+    "collei"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "多莉",
+   "aliases": [
+    "多莉",
+    "dori"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "坎蒂丝",
+   "aliases": [
+    "坎蒂丝",
+    "坎蒂絲",
+    "candace"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "莱依拉",
+   "aliases": [
+    "莱依拉",
+    "萊依拉",
+    "layla"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "珐露珊",
+   "aliases": [
+    "珐露珊",
+    "faruzan"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "艾尔海森",
+   "aliases": [
+    "艾尔海森",
+    "alhaitham"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "卡维",
+   "aliases": [
+    "卡维",
+    "卡維",
+    "kaveh"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "瑶瑶",
+   "aliases": [
+    "瑶瑶",
+    "瑤瑤",
+    "yaoyao"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "云堇",
+   "aliases": [
+    "云堇",
+    "雲堇",
+    "yun jin",
+    "yunjin"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "辛焱",
+   "aliases": [
+    "辛焱",
+    "xinyan"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "白术",
+   "aliases": [
+    "白术",
+    "白朮",
+    "baizhu"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "绮良良",
+   "aliases": [
+    "绮良良",
+    "綺良良",
+    "kirara"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "林尼",
+   "aliases": [
+    "林尼",
+    "lyney"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "琳妮特",
+   "aliases": [
+    "琳妮特",
+    "lynette"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "菲米尼",
+   "aliases": [
+    "菲米尼",
+    "freminet"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "那维莱特",
+   "aliases": [
+    "那维莱特",
+    "那維萊特",
+    "neuvillette"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "莱欧斯利",
+   "aliases": [
+    "莱欧斯利",
+    "萊歐斯利",
+    "wriothesley"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "夏洛蒂",
+   "aliases": [
+    "夏洛蒂",
+    "charlotte"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "娜维娅",
+   "aliases": [
+    "娜维娅",
+    "娜維婭",
+    "navia"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "夏沃蕾",
+   "aliases": [
+    "夏沃蕾",
+    "chevreuse"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "克洛琳德",
+   "aliases": [
+    "克洛琳德",
+    "clorinde"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "阿蕾奇诺",
+   "aliases": [
+    "阿蕾奇诺",
+    "阿蕾奇諾",
+    "仆人",
+    "arlecchino",
+    "アルレッキーノ"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "希格雯",
+   "aliases": [
+    "希格雯",
+    "sigewinne"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "赛索斯",
+   "aliases": [
+    "赛索斯",
+    "賽索斯",
+    "sethos"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "嘉明",
+   "aliases": [
+    "嘉明"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "闲云",
+   "aliases": [
+    "闲云",
+    "閒雲",
+    "xianyun"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "千织",
+   "aliases": [
+    "千织",
+    "千織",
+    "chiori"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "艾梅莉埃",
+   "aliases": [
+    "艾梅莉埃",
+    "emilie"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "卡齐娜",
+   "aliases": [
+    "卡齐娜",
+    "卡齊娜",
+    "kachina"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "玛拉妮",
+   "aliases": [
+    "玛拉妮",
+    "瑪拉妮",
+    "mualani"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "基尼奇",
+   "aliases": [
+    "基尼奇",
+    "kinich"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "希诺宁",
+   "aliases": [
+    "希诺宁",
+    "xilonen"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "恰斯卡",
+   "aliases": [
+    "恰斯卡",
+    "chasca"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "欧洛伦",
+   "aliases": [
+    "欧洛伦",
+    "ororon"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "玛薇卡",
+   "aliases": [
+    "玛薇卡",
+    "mavuika"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "茜特菈莉",
+   "aliases": [
+    "茜特菈莉",
+    "citlali"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "蓝砚",
+   "aliases": [
+    "蓝砚",
+    "藍硯",
+    "lanyan"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "梦见月瑞希",
+   "aliases": [
+    "梦见月瑞希",
+    "夢見月瑞希",
+    "瑞希",
+    "mizuki"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "瓦蕾莎",
+   "aliases": [
+    "瓦蕾莎",
+    "varesa"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "爱可菲",
+   "aliases": [
+    "爱可菲",
+    "愛可菲",
+    "escoffier"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "丝柯克",
+   "aliases": [
+    "丝柯克",
+    "絲柯克",
+    "skirk"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "伊涅芙",
+   "aliases": [
+    "伊涅芙",
+    "ineffa"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "法尔伽",
+   "aliases": [
+    "法尔伽",
+    "varka"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "杜林",
+   "aliases": [
+    "杜林",
+    "durin"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "哥伦比娅",
+   "aliases": [
+    "哥伦比娅",
+    "columbina"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "丘丘人",
+   "aliases": [
+    "丘丘人",
+    "hilichurl",
+    "ヒルチャール"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "黑塔",
+   "aliases": [
+    "黑塔",
+    "大黑塔",
+    "小黑塔",
+    "herta",
+    "the herta",
+    "theherta",
+    "ヘルタ"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "花火",
+   "aliases": [
+    "花火",
+    "sparkle",
+    "花火ちゃん"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "流萤",
+   "aliases": [
+    "流萤",
+    "流螢",
+    "firefly",
+    "ホタル"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "知更鸟",
+   "aliases": [
+    "知更鸟",
+    "知更鳥",
+    "robin",
+    "ロビン"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "希儿",
+   "aliases": [
+    "希儿",
+    "希兒",
+    "seele",
+    "ゼーレ"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "布洛妮娅",
+   "aliases": [
+    "布洛妮娅",
+    "布洛妮婭",
+    "bronya",
+    "ブローニャ"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "银狼",
+   "aliases": [
+    "银狼",
+    "銀狼",
+    "silver wolf",
+    "silverwolf",
+    "silwolf",
+    "シルバーウルフ"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "卡芙卡",
+   "aliases": [
+    "卡芙卡",
+    "kafka",
+    "カフカ"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "三月七",
+   "aliases": [
+    "三月七",
+    "march 7th",
+    "march seventh"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "丹恒",
+   "aliases": [
+    "丹恒",
+    "dan heng",
+    "danheng"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "姬子",
+   "aliases": [
+    "姬子",
+    "himeko",
+    "姫子"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "瓦尔特",
+   "aliases": [
+    "瓦尔特",
+    "welt"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "景元",
+   "aliases": [
+    "景元",
+    "jing yuan",
+    "jingyuan"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "镜流",
+   "aliases": [
+    "镜流",
+    "鏡流",
+    "jingliu"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "符玄",
+   "aliases": [
+    "符玄",
+    "fu xuan",
+    "fuxuan"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "青雀",
+   "aliases": [
+    "青雀",
+    "qingque"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "停云",
+   "aliases": [
+    "停云",
+    "停雲",
+    "tingyun"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "白露",
+   "aliases": [
+    "白露",
+    "bailu"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "彦卿",
+   "aliases": [
+    "彦卿",
+    "彦卿",
+    "yanqing"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "罗刹",
+   "aliases": [
+    "罗刹",
+    "羅剎",
+    "luocha"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "藿藿",
+   "aliases": [
+    "藿藿",
+    "huohuo"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "寒鸦",
+   "aliases": [
+    "寒鸦",
+    "寒鴉",
+    "hanya"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "雪衣",
+   "aliases": [
+    "雪衣",
+    "xueyi"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "阮·梅",
+   "aliases": [
+    "阮·梅",
+    "阮梅",
+    "ruan mei",
+    "ruanmei"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "真理医生",
+   "aliases": [
+    "真理医生",
+    "真理醫生",
+    "dr ratio",
+    "dr. ratio",
+    "ratio"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "托帕",
+   "aliases": [
+    "托帕",
+    "topaz"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "砂金",
+   "aliases": [
+    "砂金",
+    "aventurine"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "黄泉",
+   "aliases": [
+    "黄泉",
+    "acheron"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "波提欧",
+   "aliases": [
+    "波提欧",
+    "波提歐",
+    "boothill"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "翡翠",
+   "aliases": [
+    "翡翠",
+    "jade"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "银枝",
+   "aliases": [
+    "银枝",
+    "銀枝",
+    "argenti"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "云璃",
+   "aliases": [
+    "云璃",
+    "雲璃",
+    "yunli"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "椒丘",
+   "aliases": [
+    "椒丘",
+    "jiaoqiu"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "飞霄",
+   "aliases": [
+    "飞霄",
+    "飛霄",
+    "feixiao"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "灵砂",
+   "aliases": [
+    "灵砂",
+    "靈砂",
+    "lingsha"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "貊泽",
+   "aliases": [
+    "貊泽",
+    "moze"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "乱破",
+   "aliases": [
+    "乱破",
+    "亂破",
+    "rappa"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "星期日",
+   "aliases": [
+    "星期日"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "忘归人",
+   "aliases": [
+    "忘归人",
+    "忘歸人",
+    "fugue"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "黑天鹅",
+   "aliases": [
+    "黑天鹅",
+    "黑天鵝",
+    "black swan"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "阿格莱雅",
+   "aliases": [
+    "阿格莱雅",
+    "aglaea"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "缇宝",
+   "aliases": [
+    "缇宝",
+    "緹寶",
+    "tribbie"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "万敌",
+   "aliases": [
+    "万敌",
+    "萬敵",
+    "mydei"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "遐蝶",
+   "aliases": [
+    "遐蝶",
+    "castorice"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "那刻夏",
+   "aliases": [
+    "那刻夏",
+    "anaxa"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "风堇",
+   "aliases": [
+    "风堇",
+    "hyacine"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "赛飞儿",
+   "aliases": [
+    "赛飞儿",
+    "賽飛兒",
+    "cipher"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "白厄",
+   "aliases": [
+    "白厄",
+    "phainon"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "海瑟音",
+   "aliases": [
+    "海瑟音",
+    "hysilens"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "刻律德菈",
+   "aliases": [
+    "刻律德菈",
+    "cerydra"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "昔涟",
+   "aliases": [
+    "昔涟",
+    "昔漣",
+    "cyrene"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "艾莲",
+   "aliases": [
+    "艾莲",
+    "艾蓮",
+    "ellen",
+    "ellen joe",
+    "エレン"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "妮可",
+   "aliases": [
+    "妮可",
+    "nicole",
+    "nicole demara",
+    "ニコ・デマラ",
+    "ニコ"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "铃",
+   "aliases": [
+    "Belle",
+    "铃&妮可",
+    "铃（绝区零）",
+    "贝尔"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "苍角",
+   "aliases": [
+    "苍角",
+    "蒼角",
+    "soukaku",
+    "ソウカク"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "朱鸢",
+   "aliases": [
+    "朱鸢",
+    "朱鳶",
+    "zhu yuan",
+    "zhuyuan"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "青衣",
+   "aliases": [
+    "青衣",
+    "qingyi"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "简·杜",
+   "aliases": [
+    "简·杜",
+    "簡·杜",
+    "简杜",
+    "jane doe",
+    "janedoe"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "柏妮思",
+   "aliases": [
+    "柏妮思",
+    "burnice"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "月城柳",
+   "aliases": [
+    "月城柳",
+    "月城",
+    "yanagi"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "莱特",
+   "aliases": [
+    "莱特",
+    "萊特",
+    "lighter"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "星见雅",
+   "aliases": [
+    "星见雅",
+    "星見雅",
+    "miyabi",
+    "みやび"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "浅羽悠真",
+   "aliases": [
+    "浅羽悠真",
+    "淺羽悠真",
+    "悠真",
+    "harumasa"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "耀嘉音",
+   "aliases": [
+    "耀嘉音",
+    "astra yao",
+    "astra"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "伊芙琳",
+   "aliases": [
+    "伊芙琳",
+    "evelyn"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "波可娜",
+   "aliases": [
+    "波可娜",
+    "pulchra"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "扳机",
+   "aliases": [
+    "扳机",
+    "扳機",
+    "トリガー"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "薇薇安",
+   "aliases": [
+    "薇薇安",
+    "vivian"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "雨果",
+   "aliases": [
+    "雨果",
+    "hugo"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "仪玄",
+   "aliases": [
+    "仪玄",
+    "儀玄",
+    "yi xuan",
+    "yixuan"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "橘福福",
+   "aliases": [
+    "橘福福",
+    "ju fufu",
+    "jufufu"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "潘引壶",
+   "aliases": [
+    "潘引壶",
+    "pan yinhu"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "柚叶",
+   "aliases": [
+    "柚叶",
+    "柚葉",
+    "yuzuha"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "奥菲丝",
+   "aliases": [
+    "奥菲丝",
+    "奧菲絲",
+    "orpha"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "露西",
+   "aliases": [
+    "露西（绝区零）",
+    "lucy（zzz）"
+   ],
+   "short_aliases": [
+    "露西",
+    "lucy"
+   ],
+   "context": [
+    "绝区零",
+    "絕區零",
+    "zzz",
+    "zenless",
+    "妮可",
+    "艾莲",
+    "铃&妮可",
+    "凯撒",
+    "派派"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "派派",
+   "aliases": [
+    "派派",
+    "piper"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "凯撒",
+   "aliases": [
+    "凯撒",
+    "凱撒",
+    "caesar"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "安比",
+   "aliases": [
+    "安比",
+    "anby"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "比利",
+   "aliases": [
+    "比利",
+    "billy"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "猫又",
+   "aliases": [
+    "猫又",
+    "貓又",
+    "nekomata"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "珂蕾妲",
+   "aliases": [
+    "珂蕾妲",
+    "koleda"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "莱卡恩",
+   "aliases": [
+    "莱卡恩",
+    "lycaon"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "可琳",
+   "aliases": [
+    "可琳",
+    "corin"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "格莉丝",
+   "aliases": [
+    "格莉丝",
+    "grace"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "赛斯",
+   "aliases": [
+    "赛斯",
+    "賽斯",
+    "seth"
+   ]
+  },
+  {
+   "work": "绝区零",
+   "character": "安东",
+   "aliases": [
+    "安东",
+    "安東",
+    "anton"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "尤诺",
+   "aliases": [
+    "尤诺",
+    "尤諾",
+    "iuno",
+    "ユノ"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "菲比",
+   "aliases": [
+    "菲比",
+    "phoebe",
+    "フィービー"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "今汐",
+   "aliases": [
+    "今汐",
+    "jinhsi"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "长离",
+   "aliases": [
+    "长离",
+    "長離",
+    "changli"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "吟霖",
+   "aliases": [
+    "吟霖",
+    "yinlin"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "守岸人",
+   "aliases": [
+    "守岸人",
+    "shorekeeper"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "折枝",
+   "aliases": [
+    "折枝",
+    "zhezhi"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "珂莱塔",
+   "aliases": [
+    "珂莱塔",
+    "珂萊塔",
+    "carlotta"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "洛可可",
+   "aliases": [
+    "洛可可",
+    "roccia"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "布兰特",
+   "aliases": [
+    "布兰特",
+    "布蘭特",
+    "brant"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "坎特蕾拉",
+   "aliases": [
+    "坎特蕾拉",
+    "cantarella"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "赞妮",
+   "aliases": [
+    "赞妮",
+    "zani"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "夏空",
+   "aliases": [
+    "夏空",
+    "ciaccona"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "卡提希娅",
+   "aliases": [
+    "卡提希娅",
+    "卡提希婭",
+    "cartethyia",
+    "卡提西亚"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "露帕",
+   "aliases": [
+    "露帕",
+    "lupa"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "弗洛洛",
+   "aliases": [
+    "弗洛洛",
+    "phrolova"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "嘉贝莉娜",
+   "aliases": [
+    "嘉贝莉娜",
+    "嘉貝莉娜",
+    "galbrena"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "仇远",
+   "aliases": [
+    "仇远",
+    "qiuyuan"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "奥古斯塔",
+   "aliases": [
+    "奥古斯塔",
+    "奧古斯塔",
+    "augusta"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "琳奈",
+   "aliases": [
+    "琳奈",
+    "linnea"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "千咲",
+   "aliases": [
+    "千咲",
+    "chisa"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "漂泊者",
+   "aliases": [
+    "漂泊者",
+    "rover"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "秧秧",
+   "aliases": [
+    "秧秧",
+    "yangyang"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "炽霞",
+   "aliases": [
+    "炽霞",
+    "熾霞",
+    "chixia"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "白芷",
+   "aliases": [
+    "白芷",
+    "baizhi"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "忌炎",
+   "aliases": [
+    "忌炎",
+    "jiyan"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "卡卡罗",
+   "aliases": [
+    "卡卡罗",
+    "卡卡羅",
+    "calcharo"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "安可",
+   "aliases": [
+    "安可",
+    "encore"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "维里奈",
+   "aliases": [
+    "维里奈",
+    "維里奈",
+    "verina"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "凌阳",
+   "aliases": [
+    "凌阳",
+    "凌陽",
+    "lingyang"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "莫特斐",
+   "aliases": [
+    "莫特斐",
+    "mortefi"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "散华",
+   "aliases": [
+    "散华",
+    "散華",
+    "sanhua"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "丹瑾",
+   "aliases": [
+    "丹瑾",
+    "danjin"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "桃析",
+   "aliases": [
+    "桃析",
+    "taoqi"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "相里要",
+   "aliases": [
+    "相里要",
+    "xiangli yao"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "釉瑚",
+   "aliases": [
+    "釉瑚",
+    "youhu"
+   ]
+  },
+  {
+   "work": "鸣潮",
+   "character": "椿",
+   "aliases": [
+    "camellya",
+    "カメリア"
+   ],
+   "short_aliases": [
+    "椿"
+   ],
+   "context": [
+    "鸣潮",
+    "鳴潮",
+    "wuthering",
+    "今汐",
+    "长离",
+    "守岸人",
+    "漂泊者",
+    "菲比",
+    "尤诺",
+    "珂莱塔",
+    "折枝",
+    "吟霖"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "小鸟游星野",
+   "aliases": [
+    "小鸟游星野",
+    "小鳥遊ホシノ",
+    "小鸟游",
+    "小鳥遊",
+    "ホシノ",
+    "hoshino",
+    "takanashi hoshino"
+   ],
+   "short_aliases": [
+    "星野"
+   ],
+   "context": [
+    "蔚蓝档案",
+    "碧蓝档案",
+    "藍檔案",
+    "blue archive",
+    "ブルアカ",
+    "bluearchive",
+    "阿罗娜",
+    "白子",
+    "日奈",
+    "星野",
+    "优香",
+    "未花",
+    "梓",
+    "花子",
+    "hoshino",
+    "shiroko",
+    "hina",
+    "kisaki",
+    "aris"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "空崎日奈",
+   "aliases": [
+    "空崎日奈",
+    "空崎ヒナ",
+    "日奈",
+    "ヒナ",
+    "hina",
+    "sorasaki hina"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "陆八魔阿露",
+   "aliases": [
+    "陆八魔阿露",
+    "陸八魔アル",
+    "阿露",
+    "aru"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "浅黄睦月",
+   "aliases": [
+    "浅黄睦月",
+    "浅黄ムツキ",
+    "睦月",
+    "ムツキ",
+    "mutsumi",
+    "asagi mutsumi"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "黑见芹香",
+   "aliases": [
+    "黑见芹香",
+    "黒見セリカ",
+    "芹香",
+    "セリカ",
+    "serika"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "十六夜野乃美",
+   "aliases": [
+    "十六夜野乃美",
+    "十六夜ノノミ",
+    "野乃美",
+    "ノノミ",
+    "nonomi"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "奥空绫音",
+   "aliases": [
+    "奥空绫音",
+    "奥空アヤネ",
+    "绫音",
+    "アヤネ",
+    "ayane"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "砂狼白子",
+   "aliases": [
+    "砂狼白子",
+    "砂狼シロコ",
+    "白子",
+    "シロコ",
+    "shiroko",
+    "sunaookami shiroko"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "银镜伊织",
+   "aliases": [
+    "银镜伊织",
+    "銀鏡イオリ",
+    "伊织",
+    "イオリ",
+    "iori"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "一之濑明日奈",
+   "aliases": [
+    "一之濑明日奈",
+    "一之瀬アスナ",
+    "明日奈",
+    "アスナ",
+    "asuna",
+    "ichinose asuna"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "角楯卡琳",
+   "aliases": [
+    "角楯卡琳",
+    "角楯カリン",
+    "卡琳",
+    "カリン",
+    "karin"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "室笠茜",
+   "aliases": [
+    "室笠茜",
+    "室笠アカネ",
+    "アカネ",
+    "akane"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "飞鸟马时",
+   "aliases": [
+    "飞鸟马时",
+    "飛鳥馬トキ",
+    "トキ",
+    "toki",
+    "asuma toki"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "调月莉音",
+   "aliases": [
+    "调月莉音",
+    "調月リオ",
+    "莉音",
+    "リオ",
+    "rio"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "圣园未花",
+   "aliases": [
+    "圣园未花",
+    "聖園ミカ",
+    "未花",
+    "ミカ",
+    "mika",
+    "misono mika"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "桐藤渚",
+   "aliases": [
+    "桐藤渚",
+    "桐藤ナギサ",
+    "ナギサ",
+    "nagisa"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "剑先鹤城",
+   "aliases": [
+    "剑先鹤城",
+    "剣先ツルギ",
+    "鹤城",
+    "ツルギ",
+    "tsurugi"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "静山真白",
+   "aliases": [
+    "静山真白",
+    "静山マシロ",
+    "真白",
+    "マシロ",
+    "mashiro"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "白洲梓",
+   "aliases": [
+    "白洲梓",
+    "白洲アズサ",
+    "アズサ",
+    "azusa"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "阿慈谷日步美",
+   "aliases": [
+    "阿慈谷日步美",
+    "阿慈谷ヒフミ",
+    "日步美",
+    "ヒフミ",
+    "hifumi"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "下江小春",
+   "aliases": [
+    "下江小春",
+    "下江コハル",
+    "小春",
+    "コハル",
+    "koharu"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "杏山和纱",
+   "aliases": [
+    "杏山和纱",
+    "杏山カズサ",
+    "和纱",
+    "カズサ",
+    "kazusa"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "桐生桔梗",
+   "aliases": [
+    "桐生桔梗",
+    "桐生キキョウ",
+    "桔梗",
+    "キキョウ",
+    "kikyou"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "和乐千世",
+   "aliases": [
+    "和乐千世",
+    "和楽チセ",
+    "千世",
+    "チセ",
+    "chise"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "桑上果穗",
+   "aliases": [
+    "桑上果穗",
+    "桑上カホ",
+    "果穗",
+    "カホ",
+    "kaho"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "春日椿",
+   "aliases": [
+    "春日椿",
+    "春日ツバキ",
+    "ツバキ",
+    "tsubaki"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "龙华妃咲",
+   "aliases": [
+    "龙华妃咲",
+    "竜華キサキ",
+    "妃咲",
+    "キサキ",
+    "kisaki"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "早濑优香",
+   "aliases": [
+    "早濑优香",
+    "早瀬ユウカ",
+    "优香",
+    "ユウカ",
+    "yuuka",
+    "hayase yuuka"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "生盐诺亚",
+   "aliases": [
+    "生盐诺亚",
+    "生塩ノア",
+    "诺亚",
+    "ノア",
+    "noa"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "明星日鞠",
+   "aliases": [
+    "明星日鞠",
+    "明星ヒマリ",
+    "日鞠",
+    "ヒマリ",
+    "himari"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "春原心奈",
+   "aliases": [
+    "春原心奈",
+    "春原ココナ",
+    "心奈",
+    "ココナ",
+    "kokona"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "春原瞬",
+   "aliases": [
+    "春原瞬",
+    "春原シュン",
+    "シュン",
+    "shun",
+    "sunohara shun"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "柚鸟夏",
+   "aliases": [
+    "柚鸟夏",
+    "柚鳥ナツ",
+    "ナツ",
+    "natsu"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "栗村爱莉",
+   "aliases": [
+    "栗村爱莉",
+    "栗村アイリ",
+    "爱莉",
+    "アイリ",
+    "airi"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "伊原木好美",
+   "aliases": [
+    "伊原木好美",
+    "伊原木ヨシミ",
+    "好美",
+    "ヨシミ",
+    "yoshimi"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "小涂真纪",
+   "aliases": [
+    "小涂真纪",
+    "小塗マキ",
+    "真纪",
+    "マキ",
+    "maki",
+    "konoka maki"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "久田泉奈",
+   "aliases": [
+    "久田泉奈",
+    "久田イズナ",
+    "泉奈",
+    "イズナ",
+    "izuna"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "大野月咏",
+   "aliases": [
+    "大野月咏",
+    "大野ツクヨ",
+    "月咏",
+    "ツクヨ",
+    "tsukuyo"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "千鸟满",
+   "aliases": [
+    "千鸟满",
+    "千鳥ミチル",
+    "ミチル",
+    "michiru"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "阿罗娜",
+   "aliases": [
+    "阿罗娜",
+    "アロナ",
+    "arona"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "普拉娜",
+   "aliases": [
+    "普拉娜",
+    "プラナ",
+    "plana"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "七神凛",
+   "aliases": [
+    "七神凛",
+    "七神リン",
+    "七神"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "天童爱丽丝",
+   "aliases": [
+    "天童爱丽丝",
+    "天童アリス",
+    "天童爱麗絲",
+    "aris",
+    "tendou aris"
+   ],
+   "short_aliases": [
+    "アリス",
+    "爱丽丝"
+   ],
+   "context": [
+    "蔚蓝档案",
+    "碧蓝档案",
+    "藍檔案",
+    "blue archive",
+    "ブルアカ",
+    "bluearchive",
+    "阿罗娜",
+    "白子",
+    "日奈",
+    "星野",
+    "优香",
+    "未花",
+    "梓",
+    "花子",
+    "hoshino",
+    "shiroko",
+    "hina",
+    "kisaki",
+    "aris",
+    "keI",
+    "ケイ",
+    "游戏开发部",
+    "千年",
+    "ミレニアム"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "凯伊",
+   "aliases": [
+    "ケイ"
+   ],
+   "short_aliases": [
+    "kei"
+   ],
+   "context": [
+    "蔚蓝档案",
+    "碧蓝档案",
+    "藍檔案",
+    "blue archive",
+    "ブルアカ",
+    "bluearchive",
+    "阿罗娜",
+    "白子",
+    "日奈",
+    "星野",
+    "优香",
+    "未花",
+    "梓",
+    "花子",
+    "hoshino",
+    "shiroko",
+    "hina",
+    "kisaki",
+    "aris",
+    "ケイ"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "浦和花子",
+   "aliases": [
+    "浦和花子",
+    "浦和ハナコ",
+    "花子",
+    "ハナコ",
+    "hanako",
+    "urawa hanako"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "伊落玛丽",
+   "aliases": [
+    "伊落玛丽",
+    "伊落マリー",
+    "マリー",
+    "玛丽（ブルアカ）",
+    "marie"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "鬼方佳代子",
+   "aliases": [
+    "鬼方佳代子",
+    "鬼方カヨコ",
+    "佳代子",
+    "カヨコーツ",
+    "カヨコックス",
+    "kayoko"
+   ]
+  },
+  {
+   "work": "碧蓝档案",
+   "character": "百合园圣娅",
+   "aliases": [
+    "百合园圣娅",
+    "百合園セイア",
+    "百合園",
+    "セイア",
+    "seia"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "拉毗",
+   "aliases": [
+    "拉毗",
+    "rapi"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "阿妮斯",
+   "aliases": [
+    "阿妮斯",
+    "阿尼斯",
+    "anis"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "尼恩",
+   "aliases": [
+    "尼恩",
+    "neon"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "玛丽安",
+   "aliases": [
+    "玛丽安",
+    "瑪麗安",
+    "marian"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "桃乐丝",
+   "aliases": [
+    "桃乐丝",
+    "桃樂絲",
+    "dorothy",
+    "doro"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "小红帽",
+   "aliases": [
+    "小红帽",
+    "小紅帽",
+    "red hood",
+    "redhood"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "白雪公主",
+   "aliases": [
+    "白雪公主",
+    "snow white"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "长发公主",
+   "aliases": [
+    "长发公主",
+    "長髮公主",
+    "rapunzel"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "红莲",
+   "aliases": [
+    "红莲",
+    "紅蓮",
+    "scarlet"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "神罚",
+   "aliases": [
+    "神罚",
+    "神罰",
+    "modernia"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "灰姑娘",
+   "aliases": [
+    "灰姑娘"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "皇冠",
+   "aliases": [
+    "皇冠",
+    "crown"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "娜嘉",
+   "aliases": [
+    "娜嘉",
+    "naga"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "蒂亚",
+   "aliases": [
+    "蒂亚",
+    "蒂亞",
+    "tia"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "爱丽丝",
+   "aliases": [
+    "爱丽丝（妮姬）",
+    "爱丽丝-妮姬"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "露菲",
+   "aliases": [
+    "露菲",
+    "rupee"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "普丽瓦蒂",
+   "aliases": [
+    "普丽瓦蒂",
+    "privaty"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "海伦",
+   "aliases": [
+    "海伦",
+    "海倫",
+    "helm"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "麦斯威尔",
+   "aliases": [
+    "麦斯威尔",
+    "麥斯威爾",
+    "maxwell"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "德雷克",
+   "aliases": [
+    "德雷克",
+    "drake"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "拉普拉斯",
+   "aliases": [
+    "拉普拉斯（妮姬）",
+    "laplace"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "诺薇儿",
+   "aliases": [
+    "诺薇儿",
+    "novel"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "波莉",
+   "aliases": [
+    "波莉",
+    "polly"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "莉塔",
+   "aliases": [
+    "莉塔",
+    "liter"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "佩珀",
+   "aliases": [
+    "佩珀",
+    "pepper"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "毒蛇",
+   "aliases": [
+    "毒蛇",
+    "viper"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "豺狼",
+   "aliases": [
+    "豺狼",
+    "jackal"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "舒恩",
+   "aliases": [
+    "舒恩",
+    "shuen"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "安德森",
+   "aliases": [
+    "安德森",
+    "anderson"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "塞西尔",
+   "aliases": [
+    "塞西尔",
+    "cecil"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "艾可希雅",
+   "aliases": [
+    "艾可希雅",
+    "exia"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "阿尼克",
+   "aliases": [
+    "阿尼克",
+    "enikk"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "格拉维",
+   "aliases": [
+    "格拉维",
+    "grave"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "艾因",
+   "aliases": [
+    "艾因",
+    "ein"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "茨瓦伊",
+   "aliases": [
+    "茨瓦伊",
+    "zweig"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "马斯特",
+   "aliases": [
+    "马斯特",
+    "mast"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "贝伊",
+   "aliases": [
+    "贝伊",
+    "bay"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "米卡",
+   "aliases": [
+    "米卡（妮姬）",
+    "mica"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "贝洛塔",
+   "aliases": [
+    "贝洛塔",
+    "belorta"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "坎西",
+   "aliases": [
+    "坎西",
+    "cancelled"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "尼罗",
+   "aliases": [
+    "尼罗"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "阿莉亚",
+   "aliases": [
+    "阿莉亚",
+    "aria"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "索林",
+   "aliases": [
+    "索林",
+    "soline"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "尤尔夏",
+   "aliases": [
+    "尤尔夏",
+    "julia"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "米兰达",
+   "aliases": [
+    "米兰达",
+    "miranda"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "德尔塔",
+   "aliases": [
+    "德尔塔（妮姬）",
+    "delta"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "艾德",
+   "aliases": [
+    "艾德",
+    "ade"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "基里",
+   "aliases": [
+    "基里",
+    "quiry"
+   ]
+  },
+  {
+   "work": "胜利女神：妮姬",
+   "character": "贝斯蒂",
+   "aliases": [
+    "贝斯蒂",
+    "besti"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "岛风",
+   "aliases": [
+    "岛风",
+    "島風",
+    "しまかぜ",
+    "シマカゼ",
+    "shimakaze",
+    "岛风酱"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "时雨",
+   "aliases": [
+    "时雨",
+    "時雨",
+    "シグレ",
+    "时雨改二",
+    "時雨改二"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "夕立",
+   "aliases": [
+    "夕立",
+    "ゆうだち",
+    "ユウダチ",
+    "yuudachi",
+    "夕立改二"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "江风",
+   "aliases": [
+    "江风",
+    "江風",
+    "かわかぜ",
+    "kawakaze"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "山风",
+   "aliases": [
+    "山风",
+    "山風",
+    "やまかぜ",
+    "yamakaze"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "由良",
+   "aliases": [
+    "由良",
+    "ゆら",
+    "yura"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "大井",
+   "aliases": [
+    "大井",
+    "おおい",
+    "ooi"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "北上",
+   "aliases": [
+    "北上",
+    "きたかみ",
+    "kitakami"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "铃谷",
+   "aliases": [
+    "铃谷",
+    "鈴谷",
+    "すずや",
+    "suzuya"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "熊野",
+   "aliases": [
+    "熊野",
+    "くまの",
+    "kumano"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "最上",
+   "aliases": [
+    "最上",
+    "もがみ",
+    "mogami"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "三隈",
+   "aliases": [
+    "三隈",
+    "みくま",
+    "mikuma"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "利根",
+   "aliases": [
+    "利根",
+    "とね",
+    "トネ"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "筑摩",
+   "aliases": [
+    "筑摩",
+    "ちくま",
+    "chikuma"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "妙高",
+   "aliases": [
+    "妙高",
+    "みょうこう",
+    "myoukou"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "那智",
+   "aliases": [
+    "那智",
+    "なち",
+    "nachi"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "足柄",
+   "aliases": [
+    "足柄",
+    "あしがら",
+    "ashigara"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "羽黑",
+   "aliases": [
+    "羽黑",
+    "羽黒",
+    "はぐろ",
+    "haguro"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "高雄",
+   "aliases": [
+    "高雄",
+    "たかお",
+    "takao"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "爱宕",
+   "aliases": [
+    "爱宕",
+    "愛宕",
+    "あたご",
+    "atago"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "摩耶",
+   "aliases": [
+    "摩耶",
+    "マヤ"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "鸟海",
+   "aliases": [
+    "鸟海",
+    "鳥海",
+    "ちょうかい",
+    "choukai"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "金刚",
+   "aliases": [
+    "金刚",
+    "金剛",
+    "こんごう",
+    "kongou"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "比叡",
+   "aliases": [
+    "比叡",
+    "ひえい",
+    "hiei"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "榛名",
+   "aliases": [
+    "榛名",
+    "はるな",
+    "haruna"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "雾岛",
+   "aliases": [
+    "雾岛",
+    "霧島",
+    "きりしま",
+    "kirishima"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "扶桑",
+   "aliases": [
+    "扶桑",
+    "ふそう",
+    "fusou"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "山城",
+   "aliases": [
+    "山城",
+    "やましろ",
+    "yamashiro"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "伊势",
+   "aliases": [
+    "伊势",
+    "伊勢",
+    "いせ",
+    "ise"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "日向",
+   "aliases": [
+    "日向",
+    "ひゅうが",
+    "hyuuga"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "长门",
+   "aliases": [
+    "长门",
+    "長門",
+    "ながと",
+    "nagato"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "陆奥",
+   "aliases": [
+    "陆奥",
+    "陸奥",
+    "むつ",
+    "mutsu"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "大和",
+   "aliases": [
+    "大和",
+    "やまと",
+    "yamato"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "赤城",
+   "aliases": [
+    "赤城",
+    "あかぎ",
+    "akagi"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "加贺",
+   "aliases": [
+    "加贺",
+    "加賀",
+    "かが",
+    "kaga"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "苍龙",
+   "aliases": [
+    "苍龙",
+    "蒼龍",
+    "そうりゅう",
+    "souryuu"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "飞龙",
+   "aliases": [
+    "飞龙",
+    "飛龍",
+    "ひりゅう",
+    "hiryuu"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "翔鹤",
+   "aliases": [
+    "翔鹤",
+    "翔鶴",
+    "しょうかく",
+    "shoukaku"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "瑞鹤",
+   "aliases": [
+    "瑞鹤",
+    "瑞鶴",
+    "ずいかく",
+    "zuikaku"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "大凤",
+   "aliases": [
+    "大凤",
+    "大鳳",
+    "たいほう",
+    "taihou"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "云龙",
+   "aliases": [
+    "云龙",
+    "雲龍",
+    "うんりゅう",
+    "unryuu"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "天城",
+   "aliases": [
+    "天城",
+    "あまぎ",
+    "amagi"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "葛城",
+   "aliases": [
+    "葛城",
+    "かつらぎ",
+    "katsuragi"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "信浓",
+   "aliases": [
+    "信浓",
+    "信濃",
+    "しなの",
+    "shinano"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "凤翔",
+   "aliases": [
+    "凤翔",
+    "鳳翔",
+    "ほうしょう",
+    "houshou"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "龙骧",
+   "aliases": [
+    "龙骧",
+    "龍驤",
+    "りゅうじょう",
+    "ryuujou"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "吹雪",
+   "aliases": [
+    "吹雪",
+    "ふぶき"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "白雪",
+   "aliases": [
+    "白雪",
+    "しらゆき",
+    "shirayuki"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "初雪",
+   "aliases": [
+    "初雪",
+    "はつゆき",
+    "hatsuyuki"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "深雪",
+   "aliases": [
+    "深雪",
+    "みゆき"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "丛云",
+   "aliases": [
+    "丛云",
+    "叢雲",
+    "むらくも",
+    "murakumo"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "东云",
+   "aliases": [
+    "东云",
+    "東雲",
+    "しののめ",
+    "shinonome"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "薄云",
+   "aliases": [
+    "薄云",
+    "薄雲",
+    "うすぐも",
+    "usugumo"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "白云",
+   "aliases": [
+    "白云",
+    "白雲",
+    "しらくも",
+    "shirakumo"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "矶波",
+   "aliases": [
+    "矶波",
+    "磯波",
+    "いそなみ",
+    "isonami"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "浦波",
+   "aliases": [
+    "浦波",
+    "うらなみ",
+    "uranami"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "绫波",
+   "aliases": [
+    "あやなみ"
+   ],
+   "short_aliases": [
+    "绫波",
+    "綾波",
+    "ayanami"
+   ],
+   "context": [
+    "艦これ",
+    "艦隊",
+    "艦娘",
+    "改二",
+    "夕立",
+    "時雨",
+    "吹雪",
+    "島風",
+    "第六駆逐",
+    "六駆"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "敷波",
+   "aliases": [
+    "敷波",
+    "しきなみ",
+    "shikinami"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "晓",
+   "aliases": [
+    "晓",
+    "暁",
+    "あかつき",
+    "akatsuki"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "响",
+   "aliases": [
+    "响",
+    "響",
+    "ひびき",
+    "hibiki"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "雷",
+   "aliases": [
+    "雷",
+    "いかずち",
+    "ikazuchi"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "电",
+   "aliases": [
+    "电",
+    "電",
+    "いなずま",
+    "inazuma"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "初春",
+   "aliases": [
+    "初春",
+    "はつはる",
+    "hatsuharu"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "子日",
+   "aliases": [
+    "子日",
+    "ねのひ",
+    "nenohi"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "若叶",
+   "aliases": [
+    "若叶",
+    "若葉",
+    "わかば",
+    "wakaba"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "初霜",
+   "aliases": [
+    "初霜",
+    "はつしも",
+    "hatsushimo"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "有明",
+   "aliases": [
+    "有明",
+    "ありあけ",
+    "ariake"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "夕暮",
+   "aliases": [
+    "夕暮",
+    "ゆうぐれ",
+    "yuugure"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "白露",
+   "aliases": [
+    "しらつゆ",
+    "shiratsuyu",
+    "白露型",
+    "白露改"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "村雨",
+   "aliases": [
+    "村雨",
+    "むらさめ",
+    "murasame"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "五月雨",
+   "aliases": [
+    "五月雨",
+    "さみだれ",
+    "samidare"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "朝潮",
+   "aliases": [
+    "朝潮",
+    "あさしお",
+    "asashio"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "荒潮",
+   "aliases": [
+    "荒潮",
+    "あらしお",
+    "arashio"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "满潮",
+   "aliases": [
+    "满潮",
+    "満潮",
+    "みちしお",
+    "michishio"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "大潮",
+   "aliases": [
+    "大潮",
+    "おおしお",
+    "ooshio"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "霞",
+   "aliases": [
+    "霞",
+    "かすみ",
+    "kasumi"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "霰",
+   "aliases": [
+    "霰",
+    "あられ",
+    "arare"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "不知火",
+   "aliases": [
+    "不知火",
+    "しらぬい",
+    "shiranui"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "阳炎",
+   "aliases": [
+    "阳炎",
+    "陽炎",
+    "かげろう",
+    "kagerou"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "黑潮",
+   "aliases": [
+    "黑潮",
+    "黒潮",
+    "くろしお",
+    "kuroshio"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "亲潮",
+   "aliases": [
+    "亲潮",
+    "親潮",
+    "おやしお",
+    "oyashio"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "初风",
+   "aliases": [
+    "初风",
+    "初風",
+    "はつかぜ",
+    "hatsukaze"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "雪风",
+   "aliases": [
+    "雪风",
+    "雪風",
+    "ゆきかぜ",
+    "yukikaze"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "天津风",
+   "aliases": [
+    "天津风",
+    "天津風",
+    "あまつかぜ",
+    "amatsukaze"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "时津风",
+   "aliases": [
+    "时津风",
+    "時津風",
+    "ときつかぜ",
+    "tokitsukaze"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "浦风",
+   "aliases": [
+    "浦风",
+    "浦風",
+    "うらかぜ",
+    "urakaze"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "矶风",
+   "aliases": [
+    "矶风",
+    "磯風",
+    "いそかぜ",
+    "isokaze"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "滨风",
+   "aliases": [
+    "滨风",
+    "浜風",
+    "はまかぜ",
+    "hamakaze"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "谷风",
+   "aliases": [
+    "谷风",
+    "谷風",
+    "たにかぜ",
+    "tanikaze"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "野风",
+   "aliases": [
+    "野风",
+    "野風",
+    "のかぜ",
+    "nokaze"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "秋云",
+   "aliases": [
+    "秋云",
+    "秋雲",
+    "あきぐも",
+    "akigumo"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "夕云",
+   "aliases": [
+    "夕云",
+    "夕雲",
+    "ゆうぐも",
+    "yuugumo"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "卷云",
+   "aliases": [
+    "卷云",
+    "巻雲",
+    "まきぐも",
+    "makigumo"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "风云",
+   "aliases": [
+    "风云",
+    "風雲",
+    "かざぐも",
+    "kazagumo"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "长波",
+   "aliases": [
+    "长波",
+    "長波",
+    "ながなみ",
+    "naganami"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "卷波",
+   "aliases": [
+    "卷波",
+    "巻波",
+    "まきなみ",
+    "makinami"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "高波",
+   "aliases": [
+    "高波",
+    "たかなみ",
+    "takanami"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "凉波",
+   "aliases": [
+    "凉波",
+    "涼波",
+    "すずなみ",
+    "suzunami"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "藤波",
+   "aliases": [
+    "藤波",
+    "ふじなみ",
+    "fujinami"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "早波",
+   "aliases": [
+    "早波",
+    "はやなみ",
+    "hayanami"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "滨波",
+   "aliases": [
+    "滨波",
+    "浜波",
+    "はまなみ",
+    "hamanami"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "冲波",
+   "aliases": [
+    "冲波",
+    "沖波",
+    "おきなみ",
+    "okinami"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "岸波",
+   "aliases": [
+    "岸波",
+    "きしなみ",
+    "kishinami"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "朝霜",
+   "aliases": [
+    "朝霜",
+    "あさしも",
+    "asashimo"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "早霜",
+   "aliases": [
+    "早霜",
+    "はやしも",
+    "hayashimo"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "秋霜",
+   "aliases": [
+    "秋霜",
+    "あきしも",
+    "akishimo"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "清霜",
+   "aliases": [
+    "清霜",
+    "きよしも",
+    "kiyoshimo"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "大淀",
+   "aliases": [
+    "大淀",
+    "おおよど",
+    "ooyodo"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "能代",
+   "aliases": [
+    "能代",
+    "のしろ",
+    "noshiro"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "阿贺野",
+   "aliases": [
+    "阿贺野",
+    "阿賀野",
+    "あがの",
+    "agano"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "矢矧",
+   "aliases": [
+    "矢矧",
+    "やはぎ",
+    "yahagi"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "酒匂",
+   "aliases": [
+    "酒匂",
+    "さかわ",
+    "sakawa"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "明石",
+   "aliases": [
+    "明石",
+    "あかし",
+    "akashi"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "大鲸",
+   "aliases": [
+    "大鲸",
+    "大鯨",
+    "たいげい",
+    "taigei"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "香取",
+   "aliases": [
+    "香取",
+    "かとり",
+    "katori"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "鹿岛",
+   "aliases": [
+    "鹿岛",
+    "鹿島",
+    "かしま",
+    "kashima"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "长良",
+   "aliases": [
+    "长良",
+    "長良",
+    "nagara"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "五十铃",
+   "aliases": [
+    "五十铃",
+    "五十鈴",
+    "いすず",
+    "isuzu"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "名取",
+   "aliases": [
+    "名取",
+    "なとり",
+    "natori"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "鬼怒",
+   "aliases": [
+    "鬼怒",
+    "きぬ",
+    "kinu"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "阿武隈",
+   "aliases": [
+    "阿武隈",
+    "あぶくま",
+    "abukuma"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "球磨",
+   "aliases": [
+    "球磨",
+    "くま",
+    "kuma"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "多摩",
+   "aliases": [
+    "多摩",
+    "タマ"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "木曾",
+   "aliases": [
+    "木曾",
+    "木曽",
+    "kiso"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "吕500",
+   "aliases": [
+    "吕500",
+    "呂500",
+    "ro500",
+    "ro 500",
+    "ろーちゃん"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "ジャーヴィス",
+   "aliases": [
+    "ジャーヴィス",
+    "jervis"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "神風",
+   "aliases": [
+    "神風",
+    "神风",
+    "かみかぜ",
+    "kamikaze"
+   ]
+  },
+  {
+   "work": "舰队Collection",
+   "character": "軽巡棲鬼",
+   "aliases": [
+    "軽巡棲鬼",
+    "轻巡栖鬼",
+    "軽巡棲姫",
+    "轻巡栖姬"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "博丽灵梦",
+   "aliases": [
+    "博丽灵梦",
+    "博麗霊夢",
+    "博麗靈夢",
+    "灵梦",
+    "霊夢",
+    "れいむ",
+    "レイム",
+    "reimu",
+    "hakurei reimu"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "雾雨魔理沙",
+   "aliases": [
+    "雾雨魔理沙",
+    "霧雨魔理沙",
+    "魔理沙",
+    "まりさ",
+    "マリサ",
+    "marisa",
+    "kirisame marisa"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "芙兰朵露·斯卡雷特",
+   "aliases": [
+    "芙兰朵露·斯卡雷特",
+    "芙兰朵露",
+    "芙兰",
+    "フランドール",
+    "フラン",
+    "flandre",
+    "flandre scarlet",
+    "ボカロフラン"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "蕾米莉亚·斯卡雷特",
+   "aliases": [
+    "蕾米莉亚·斯卡雷特",
+    "蕾米莉亚",
+    "蕾米",
+    "レミリア",
+    "remilia",
+    "remilia scarlet"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "十六夜咲夜",
+   "aliases": [
+    "十六夜咲夜",
+    "咲夜",
+    "さくや",
+    "サクヤ",
+    "sakuya",
+    "izayoi sakuya"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "帕秋莉·诺蕾姬",
+   "aliases": [
+    "帕秋莉·诺蕾姬",
+    "帕秋莉",
+    "パチュリー",
+    "patchouli",
+    "patchouli knowledge"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "魂魄妖梦",
+   "aliases": [
+    "魂魄妖梦",
+    "妖梦",
+    "妖夢",
+    "ようむ",
+    "ヨウム",
+    "youmu",
+    "konpaku youmu"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "西行寺幽幽子",
+   "aliases": [
+    "西行寺幽幽子",
+    "幽幽子",
+    "ゆゆこ",
+    "yuyuko",
+    "saigyouji yuyuko"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "八云紫",
+   "aliases": [
+    "八云紫",
+    "八雲紫",
+    "八雲ゆかり",
+    "やくもゆかり",
+    "yukari yakumo"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "八云蓝",
+   "aliases": [
+    "八云蓝",
+    "八雲藍",
+    "八雲藍",
+    "ran yakumo"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "橙",
+   "aliases": [
+    "chen"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "伊吹萃香",
+   "aliases": [
+    "伊吹萃香",
+    "萃香",
+    "suika",
+    "ibuki suika"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "星熊勇仪",
+   "aliases": [
+    "星熊勇仪",
+    "星熊勇儀",
+    "勇仪",
+    "ゆうぎ",
+    "yuugi"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "射命丸文",
+   "aliases": [
+    "射命丸文",
+    "射命丸",
+    "文文",
+    "shameimaru aya"
+   ],
+   "short_aliases": [
+    "文",
+    "あや",
+    "aya"
+   ],
+   "context": [
+    "东方",
+    "東方",
+    "touhou",
+    "灵梦",
+    "霊夢",
+    "魔理沙",
+    "marisa",
+    "早苗",
+    "sanae",
+    "こいし",
+    "さとり",
+    "パチュリー",
+    "妖夢",
+    "youmu",
+    "レミリア",
+    "フラン",
+    "芙兰",
+    "八雲",
+    "八云",
+    "諏訪子",
+    "神奈子",
+    "菫子",
+    "天子",
+    "幽幽子",
+    "咲夜",
+    "うどんげ",
+    "鈴仙",
+    "永琳",
+    "輝夜",
+    "妹紅",
+    "文",
+    "椛"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "东风谷早苗",
+   "aliases": [
+    "东风谷早苗",
+    "東風谷早苗",
+    "早苗",
+    "さなえ",
+    "サナエ",
+    "sanae",
+    "kochiya sanae"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "洩矢诹访子",
+   "aliases": [
+    "洩矢诹访子",
+    "洩矢諏訪子",
+    "诹访子",
+    "諏訪子",
+    "すわこ",
+    "スワコ",
+    "suwako"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "八坂神奈子",
+   "aliases": [
+    "八坂神奈子",
+    "神奈子",
+    "かなこ",
+    "カナコ",
+    "kanako"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "古明地觉",
+   "aliases": [
+    "古明地觉",
+    "古明地さとり",
+    "古明地覺",
+    "さとり",
+    "サトリ",
+    "satori",
+    "komeiji satori"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "古明地恋",
+   "aliases": [
+    "古明地恋",
+    "古明地こいし",
+    "古明地戀",
+    "こいし",
+    "コイシ",
+    "koishi",
+    "komeiji koishi"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "火焰猫燐",
+   "aliases": [
+    "火焰猫燐",
+    "お燐",
+    "おリン",
+    "orin",
+    "かえんびょうりん"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "灵乌路空",
+   "aliases": [
+    "灵乌路空",
+    "お空",
+    "おくう",
+    "utsuho",
+    "okuu"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "比那名居天子",
+   "aliases": [
+    "比那名居天子",
+    "天子",
+    "てんし",
+    "テンシ",
+    "tenshi",
+    "hinanawi tenshi"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "永江衣玖",
+   "aliases": [
+    "永江衣玖",
+    "衣玖",
+    "iku"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "琪露诺",
+   "aliases": [
+    "琪露诺",
+    "琪露諾",
+    "チルノ",
+    "ちるの",
+    "cirno"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "大妖精",
+   "aliases": [
+    "大妖精",
+    "だいようせい",
+    "daiyousei"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "红美铃",
+   "aliases": [
+    "红美铃",
+    "紅美鈴",
+    "美铃",
+    "めいりん",
+    "meiling",
+    "hong meiling"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "小野冢小町",
+   "aliases": [
+    "小野冢小町",
+    "小野塚小町",
+    "小町",
+    "こまち",
+    "komachi",
+    "onozuka komachi"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "四季映姬",
+   "aliases": [
+    "四季映姬",
+    "四季映姫",
+    "映姬",
+    "えーき",
+    "エーキ",
+    "shikieiki",
+    "shiki eiki"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "风见幽香",
+   "aliases": [
+    "风见幽香",
+    "風見幽香",
+    "幽香",
+    "かざみゆうか",
+    "kazami yuuka"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "爱丽丝·玛格特罗伊德",
+   "aliases": [
+    "爱丽丝·玛格特罗伊德",
+    "爱丽丝·玛嘉托洛伊德",
+    "アリス・マーガトロイド",
+    "alice margatroid"
+   ],
+   "short_aliases": [
+    "アリス",
+    "爱丽丝",
+    "alice"
+   ],
+   "context": [
+    "东方",
+    "東方",
+    "touhou",
+    "灵梦",
+    "霊夢",
+    "魔理沙",
+    "marisa",
+    "早苗",
+    "sanae",
+    "こいし",
+    "さとり",
+    "パチュリー",
+    "妖夢",
+    "youmu",
+    "レミリア",
+    "フラン",
+    "芙兰",
+    "八雲",
+    "八云",
+    "諏訪子",
+    "神奈子",
+    "菫子",
+    "天子",
+    "幽幽子",
+    "咲夜",
+    "うどんげ",
+    "鈴仙",
+    "永琳",
+    "輝夜",
+    "妹紅",
+    "文",
+    "椛"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "蓬莱山辉夜",
+   "aliases": [
+    "蓬莱山辉夜",
+    "蓬莱山輝夜",
+    "かぐや",
+    "カグヤ",
+    "kaguya",
+    "houraisan kaguya"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "藤原妹红",
+   "aliases": [
+    "藤原妹红",
+    "藤原妹紅",
+    "妹红",
+    "もこう",
+    "mokou",
+    "fujiwara mokou"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "八意永琳",
+   "aliases": [
+    "八意永琳",
+    "永琳",
+    "えいりん",
+    "エイリン",
+    "eirin"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "因幡帝",
+   "aliases": [
+    "因幡帝",
+    "因幡てゐ",
+    "てゐ",
+    "テウィ",
+    "tewi",
+    "inaba tewi"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "铃仙",
+   "aliases": [
+    "铃仙",
+    "鈴仙",
+    "れいせん",
+    "レイセン",
+    "reisen",
+    "うどんげ",
+    "ウドンゲ"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "上白泽慧音",
+   "aliases": [
+    "上白泽慧音",
+    "上白澤慧音",
+    "慧音",
+    "けいね",
+    "keine"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "犬走椛",
+   "aliases": [
+    "犬走椛",
+    "椛",
+    "inubashiri momiji",
+    "momiji"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "键山雏",
+   "aliases": [
+    "键山雏",
+    "鍵山雛",
+    "键山",
+    "かぎやまひな"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "河城荷取",
+   "aliases": [
+    "河城荷取",
+    "荷取",
+    "にとり",
+    "ニトリ",
+    "nitori"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "水桥帕露西",
+   "aliases": [
+    "水桥帕露西",
+    "水橋パルスィ",
+    "帕露西",
+    "ぱるすぃ",
+    "パルスィ",
+    "parsee"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "娜兹玲",
+   "aliases": [
+    "娜兹玲",
+    "ナズーリン",
+    "nazrin"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "寅丸星",
+   "aliases": [
+    "寅丸星",
+    "寅丸",
+    "shou",
+    "toyosatomimi no shou"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "圣白莲",
+   "aliases": [
+    "圣白莲",
+    "聖白蓮",
+    "白莲",
+    "ひじり",
+    "ヒジリ",
+    "byakuren"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "封兽鵺",
+   "aliases": [
+    "封兽鵺",
+    "封獸鵺",
+    "鵺",
+    "ぬえ",
+    "ヌエ",
+    "nue",
+    "houjuu nue"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "多多良小伞",
+   "aliases": [
+    "多多良小伞",
+    "多多良小傘",
+    "小伞",
+    "こがさ",
+    "コガサ",
+    "kogasa"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "幽谷响子",
+   "aliases": [
+    "幽谷响子",
+    "幽谷響子",
+    "响子",
+    "きょうこ",
+    "キョウコ",
+    "kyouko"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "宫古芳香",
+   "aliases": [
+    "宫古芳香",
+    "宮古芳香",
+    "芳香",
+    "よしか",
+    "miyako yoshika"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "霍青娥",
+   "aliases": [
+    "霍青娥",
+    "青娥",
+    "せいが",
+    "セイガ",
+    "seiga"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "苏我屠自古",
+   "aliases": [
+    "苏我屠自古",
+    "蘇我屠自古",
+    "屠自古",
+    "とじこ",
+    "トジコ",
+    "tojiko"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "物部布都",
+   "aliases": [
+    "物部布都",
+    "布都",
+    "フト",
+    "futo"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "丰聪耳神子",
+   "aliases": [
+    "丰聪耳神子",
+    "豊聡耳神子",
+    "豐聰耳神子",
+    "toyosatomimi"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "二岩猯藏",
+   "aliases": [
+    "二岩猯藏",
+    "猯藏",
+    "まみぞう",
+    "マミゾウ",
+    "mamizou"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "秦心",
+   "aliases": [
+    "秦心",
+    "秦こころ",
+    "hata no kokoro"
+   ],
+   "short_aliases": [
+    "こころ",
+    "ココロ",
+    "kokoro"
+   ],
+   "context": [
+    "东方",
+    "東方",
+    "touhou",
+    "灵梦",
+    "霊夢",
+    "魔理沙",
+    "marisa",
+    "早苗",
+    "sanae",
+    "こいし",
+    "さとり",
+    "パチュリー",
+    "妖夢",
+    "youmu",
+    "レミリア",
+    "フラン",
+    "芙兰",
+    "八雲",
+    "八云",
+    "諏訪子",
+    "神奈子",
+    "菫子",
+    "天子",
+    "幽幽子",
+    "咲夜",
+    "うどんげ",
+    "鈴仙",
+    "永琳",
+    "輝夜",
+    "妹紅",
+    "文",
+    "椛"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "鬼人正邪",
+   "aliases": [
+    "鬼人正邪",
+    "正邪",
+    "せいじゃ",
+    "セイジャ",
+    "seija"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "少名针妙丸",
+   "aliases": [
+    "少名针妙丸",
+    "针妙丸",
+    "しんみょうまる",
+    "シンミョウマル",
+    "shinmyoumaru"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "堀川雷鼓",
+   "aliases": [
+    "堀川雷鼓",
+    "雷鼓",
+    "らいこ",
+    "ライコ",
+    "raiko"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "克劳恩皮丝",
+   "aliases": [
+    "克劳恩皮丝",
+    "克勞恩皮絲",
+    "クラウンピース",
+    "クラピ",
+    "clownpiece"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "宇佐见堇子",
+   "aliases": [
+    "宇佐见堇子",
+    "宇佐見菫子",
+    "宇佐见菫子",
+    "菫子",
+    "すみれこ",
+    "スミレコ",
+    "sumireko",
+    "usami sumireko"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "摩多罗隐岐奈",
+   "aliases": [
+    "摩多罗隐岐奈",
+    "摩多羅隠岐奈",
+    "隐岐奈",
+    "おきな",
+    "okina"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "玛艾露贝莉·赫恩",
+   "aliases": [
+    "玛艾露贝莉·赫恩",
+    "玛艾露贝莉",
+    "梅莉",
+    "マエリベリー",
+    "メリー",
+    "maribel"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "宇佐见莲子",
+   "aliases": [
+    "宇佐见莲子",
+    "宇佐見蓮子",
+    "莲子",
+    "蓮子",
+    "れんこ",
+    "レンコ",
+    "renko"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "稗田阿求",
+   "aliases": [
+    "稗田阿求",
+    "阿求",
+    "あきゅう",
+    "akyuu"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "character": "本居小铃",
+   "aliases": [
+    "本居小铃",
+    "本居小鈴",
+    "小铃"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "characters": [
+    "蕾米莉亚·斯卡雷特",
+    "芙兰朵露·斯卡雷特"
+   ],
+   "aliases": [
+    "レミフラ",
+    "remifura",
+    "remifla"
+   ]
+  },
+  {
+   "work": "Fate/stay night",
+   "character": "阿尔托莉雅·潘德拉贡",
+   "aliases": [
+    "阿尔托莉雅·潘德拉贡",
+    "阿尔托莉雅",
+    "アルトリア",
+    "artoria",
+    "artoria pendragon",
+    "セイバー",
+    "saber",
+    "セイバーオルタ",
+    "saber alter",
+    "黑呆",
+    "黑saber",
+    "騎士王"
+   ]
+  },
+  {
+   "work": "Fate/stay night",
+   "character": "远坂凛",
+   "aliases": [
+    "远坂凛",
+    "遠坂凛",
+    "远坂",
+    "遠坂",
+    "rin tohsaka",
+    "tohsaka rin",
+    "とおさかりん"
+   ]
+  },
+  {
+   "work": "Fate/stay night",
+   "character": "间桐樱",
+   "aliases": [
+    "间桐樱",
+    "間桐桜",
+    "间桐",
+    "間桐",
+    "sakura matou",
+    "matou sakura"
+   ]
+  },
+  {
+   "work": "Fate/kaleid liner 魔法少女☆伊莉雅",
+   "character": "伊莉雅丝菲尔·冯·爱因兹贝伦",
+   "aliases": [
+    "伊莉雅丝菲尔·冯·爱因兹贝伦",
+    "伊莉雅丝菲尔",
+    "伊莉雅",
+    "イリヤ",
+    "イリヤスフィール",
+    "イリヤちゃん",
+    "illya",
+    "illyasviel",
+    "illyasviel von einzbern"
+   ]
+  },
+  {
+   "work": "Fate/kaleid liner 魔法少女☆伊莉雅",
+   "character": "克洛伊·冯·爱因兹贝伦",
+   "aliases": [
+    "克洛伊·冯·爱因兹贝伦",
+    "克洛伊",
+    "クロエ",
+    "chloe von einzbern",
+    "kuroe"
+   ]
+  },
+  {
+   "work": "Fate/kaleid liner 魔法少女☆伊莉雅",
+   "character": "美游·艾德费尔特",
+   "aliases": [
+    "美游·艾德费尔特",
+    "美游",
+    "美遊",
+    "ミユ",
+    "miyu",
+    "miyu edelfelt"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "玛修·基列莱特",
+   "aliases": [
+    "玛修·基列莱特",
+    "玛修",
+    "马修",
+    "マシュ",
+    "マシュ・キリエライト",
+    "mash",
+    "mashu",
+    "mash kyrielight"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "摩根",
+   "aliases": [
+    "摩根",
+    "モルガン",
+    "morgan",
+    "摩根·勒·菲"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "贞德",
+   "aliases": [
+    "贞德",
+    "貞德",
+    "ジャンヌ",
+    "ジャンヌ・ダルク",
+    "jeanne",
+    "jeanne d'arc",
+    "聖女"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "贞德Alter",
+   "aliases": [
+    "贞德alter",
+    "贞德·alter",
+    "ジャンヌ・オルタ",
+    "ジャンヌオルタ",
+    "邪ンヌ",
+    "jeanne alter"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "加藤段蔵",
+   "aliases": [
+    "加藤段蔵",
+    "加藤段藏",
+    "段蔵",
+    "だんぞう",
+    "katou danzo",
+    "danzo"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "藤丸立香",
+   "aliases": [
+    "藤丸立香",
+    "藤丸",
+    "立香",
+    "ぐだ男",
+    "ぐだ子",
+    "ritsuka fujimaru",
+    "gudao",
+    "gudako"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "斯卡哈",
+   "aliases": [
+    "斯卡哈",
+    "スカサハ",
+    "scathach"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "斯卡蒂",
+   "aliases": [
+    "斯卡蒂",
+    "スカディ",
+    "skadi"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "阿斯托尔福",
+   "aliases": [
+    "阿斯托尔福",
+    "アストルフォ",
+    "astolfo"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "源赖光",
+   "aliases": [
+    "源赖光",
+    "源賴光",
+    "赖光",
+    "頼光",
+    "raikou",
+    "minamoto no raikou"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "酒吞童子",
+   "aliases": [
+    "酒吞童子",
+    "酒吞",
+    "酒呑童子",
+    "酒呑",
+    "shuten",
+    "shuten douji"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "阿比盖尔·威廉姆斯",
+   "aliases": [
+    "阿比盖尔·威廉姆斯",
+    "阿比盖尔",
+    "アビー",
+    "アビゲイル",
+    "abigail",
+    "abby"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "BB",
+   "aliases": [
+    "bbちゃん",
+    "ビービー"
+   ],
+   "short_aliases": [
+    "bb"
+   ],
+   "context": [
+    "fgo",
+    "fate/grand order",
+    "マシュ",
+    "mash",
+    "セイバー",
+    "saber",
+    "遠坂",
+    "远坂",
+    "イリヤ",
+    "illya",
+    "ジャンヌ",
+    "モルガン",
+    "スカサハ"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "尼禄·克劳狄乌斯",
+   "aliases": [
+    "尼禄·克劳狄乌斯",
+    "尼禄",
+    "ネロ",
+    "nero claudius"
+   ],
+   "short_aliases": [
+    "nero"
+   ],
+   "context": [
+    "fgo",
+    "fate",
+    "meltryllis",
+    "meltlilith",
+    "メルトリリス",
+    "マシュ",
+    "mash",
+    "セイバー",
+    "saber",
+    "ネロ"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "梅尔特莉莉丝",
+   "aliases": [
+    "梅尔特莉莉丝",
+    "メルトリリス",
+    "meltryllis",
+    "meltlilith"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "冲田总司",
+   "aliases": [
+    "冲田总司",
+    "沖田総司",
+    "冲田",
+    "沖田",
+    "オキタ",
+    "okita",
+    "okita souji"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "织田信长",
+   "aliases": [
+    "织田信长",
+    "織田信長",
+    "信长",
+    "信長",
+    "ノブナガ",
+    "nobunaga",
+    "oda nobunaga"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "玉藻前",
+   "aliases": [
+    "玉藻前",
+    "玉藻",
+    "タマモ",
+    "tamamo"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "清姬",
+   "aliases": [
+    "清姬",
+    "清姫",
+    "キヨヒメ",
+    "kiyohime"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "巴御前",
+   "aliases": [
+    "巴御前",
+    "tomoe gozen"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "宫本武藏",
+   "aliases": [
+    "宫本武藏",
+    "宮本武蔵",
+    "武藏",
+    "ムサシ",
+    "musashi"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "始皇帝",
+   "aliases": [
+    "始皇帝",
+    "秦皇",
+    "qin shi huang"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "诸葛孔明",
+   "aliases": [
+    "诸葛孔明",
+    "諸葛孔明",
+    "孔明",
+    "エルメロイ二世",
+    "韦伯",
+    "waver",
+    "zhuge liang"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "奥斯曼狄斯",
+   "aliases": [
+    "奥斯曼狄斯",
+    "オジマンディアス",
+    "ozymandias",
+    "拉美西斯二世",
+    "ramesses"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "库·丘林",
+   "aliases": [
+    "库丘林",
+    "クー・フーリン",
+    "cu chulainn"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "梅林",
+   "aliases": [
+    "梅林",
+    "マーリン",
+    "merlin"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "罗曼尼·阿其曼",
+   "aliases": [
+    "罗曼尼·阿其曼",
+    "罗曼",
+    "ロマン",
+    "romani"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "奥尔加玛丽",
+   "aliases": [
+    "奥尔加玛丽",
+    "オルガマリー",
+    "olga marie"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "开膛手杰克",
+   "aliases": [
+    "开膛手杰克",
+    "ジャック・ザ・リッパー",
+    "jack the ripper"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "弗拉德三世",
+   "aliases": [
+    "弗拉德三世",
+    "ヴラド三世",
+    "vlad iii"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "克娄巴特拉",
+   "aliases": [
+    "克娄巴特拉",
+    "クレオパトラ",
+    "cleopatra"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "魁札尔·科亚特尔",
+   "aliases": [
+    "魁札尔·科亚特尔",
+    "ケツァルコアトル",
+    "quetzalcoatl"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "迦摩",
+   "aliases": [
+    "迦摩",
+    "カーマ",
+    "kama"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "谜之女主角X",
+   "aliases": [
+    "谜之女主角x",
+    "謎のヒロインx",
+    "mysterious heroine x"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "阿尔托莉雅·卡斯特",
+   "aliases": [
+    "阿尔托莉雅·卡斯特",
+    "キャストリア",
+    "castoria"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "奥伯龙",
+   "aliases": [
+    "奥伯龙",
+    "オベロン",
+    "oberon"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "妖精骑士兰斯洛特",
+   "aliases": [
+    "妖精骑士兰斯洛特",
+    "メリュジーヌ",
+    "melusine"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "妖精骑士高文",
+   "aliases": [
+    "妖精骑士高文",
+    "バーゲスト",
+    "barghest"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "妖精骑士崔斯坦",
+   "aliases": [
+    "妖精骑士崔斯坦",
+    "バーヴァン・シー",
+    "baobhan sith"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "莫德雷德",
+   "aliases": [
+    "莫德雷德",
+    "モードレッド",
+    "mordred"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "高文",
+   "aliases": [
+    "高文",
+    "ガウェイン",
+    "gawain"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "兰斯洛特",
+   "aliases": [
+    "兰斯洛特",
+    "ランスロット",
+    "lancelot"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "崔斯坦",
+   "aliases": [
+    "崔斯坦",
+    "トリスタン",
+    "tristan"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "贝德维尔",
+   "aliases": [
+    "贝德维尔",
+    "ベディヴィエール",
+    "bedivere"
+   ]
+  },
+  {
+   "work": "Fate/Grand Order",
+   "character": "加雷斯",
+   "aliases": [
+    "加雷斯",
+    "ガレス",
+    "gareth"
+   ]
+  },
+  {
+   "work": "梦幻之星Online2",
+   "character": "マトイ",
+   "aliases": [
+    "マトイ",
+    "matoi",
+    "マトイちゃん"
+   ]
+  },
+  {
+   "work": "梦幻之星Online2",
+   "character": "クーナ",
+   "aliases": [
+    "クーナ",
+    "quna",
+    "クーナちゃん"
+   ]
+  },
+  {
+   "work": "梦幻之星Online2",
+   "character": "ジェネ",
+   "aliases": [
+    "ジェネ",
+    "gene（pso2）"
+   ]
+  },
+  {
+   "work": "少女与战车",
+   "character": "西住真穗",
+   "aliases": [
+    "西住真穗",
+    "西住まほ",
+    "まほ",
+    "マホ",
+    "maho",
+    "nishizumi maho"
+   ]
+  },
+  {
+   "work": "少女与战车",
+   "character": "西住美穗",
+   "aliases": [
+    "西住美穗",
+    "西住みほ",
+    "みほ",
+    "miho",
+    "nishizumi miho"
+   ]
+  },
+  {
+   "work": "少女与战车",
+   "character": "岛田爱里寿",
+   "aliases": [
+    "岛田爱里寿",
+    "島田愛里寿",
+    "爱里寿",
+    "愛里寿",
+    "arisa",
+    "shimada arisu"
+   ]
+  },
+  {
+   "work": "少女与战车",
+   "character": "大吉岭",
+   "aliases": [
+    "大吉岭",
+    "ダージリン",
+    "darjeeling"
+   ]
+  },
+  {
+   "work": "少女与战车",
+   "character": "橙黄白毫",
+   "aliases": [
+    "橙黄白毫",
+    "オレンジペコ",
+    "orange pekoe"
+   ]
+  },
+  {
+   "work": "少女与战车",
+   "character": "阿萨姆",
+   "aliases": [
+    "阿萨姆",
+    "アッサム",
+    "assam"
+   ]
+  },
+  {
+   "work": "少女与战车",
+   "character": "喀秋莎",
+   "aliases": [
+    "喀秋莎",
+    "カチューシャ",
+    "katyusha"
+   ]
+  },
+  {
+   "work": "少女与战车",
+   "character": "农娜",
+   "aliases": [
+    "农娜",
+    "ノンナ",
+    "nonna"
+   ]
+  },
+  {
+   "work": "少女与战车",
+   "character": "克拉拉",
+   "aliases": [
+    "克拉拉",
+    "クララ",
+    "klara"
+   ]
+  },
+  {
+   "work": "少女与战车",
+   "character": "安丘比",
+   "aliases": [
+    "安丘比",
+    "アンチョビ",
+    "anchovy"
+   ]
+  },
+  {
+   "work": "少女与战车",
+   "character": "佩帕罗尼",
+   "aliases": [
+    "佩帕罗尼",
+    "ペパロニ",
+    "pepperoni"
+   ]
+  },
+  {
+   "work": "少女与战车",
+   "character": "马洛丽",
+   "aliases": [
+    "马洛丽",
+    "マロリー",
+    "mallory"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "特别周",
+   "aliases": [
+    "特别周",
+    "スペシャルウィーク",
+    "special week"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "无声铃鹿",
+   "aliases": [
+    "无声铃鹿",
+    "サイレンススズカ",
+    "silence suzuka"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "东海帝王",
+   "aliases": [
+    "东海帝王",
+    "トウカイテイオー",
+    "tokai teio"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "目白麦昆",
+   "aliases": [
+    "目白麦昆",
+    "メジロマックイーン",
+    "mejiro mcqueen"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "黄金船",
+   "aliases": [
+    "黄金船",
+    "ゴールドシップ",
+    "gold ship"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "伏特加",
+   "aliases": [
+    "伏特加",
+    "ウオッカ",
+    "vodka"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "大和赤骥",
+   "aliases": [
+    "大和赤骥",
+    "ダイワスカーレット",
+    "daiwa scarlet"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "神鹰",
+   "aliases": [
+    "神鹰",
+    "エルコンドルパサー",
+    "el condor pasa"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "草上飞",
+   "aliases": [
+    "草上飞",
+    "グラスワンダー",
+    "grass wonder"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "鲁道夫象征",
+   "aliases": [
+    "鲁道夫象征",
+    "シンボリルドルフ",
+    "symboli rudoルフ"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "气槽",
+   "aliases": [
+    "气槽",
+    "エアグルーヴ",
+    "air groove"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "爱丽速子",
+   "aliases": [
+    "爱丽速子",
+    "アグネスタキオン",
+    "agnes tachyon"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "曼城茶座",
+   "aliases": [
+    "曼城茶座",
+    "マンハッタンカフェ",
+    "manhattan cafe"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "米浴",
+   "aliases": [
+    "米浴",
+    "ライスシャワー",
+    "rice shower"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "美浦波旁",
+   "aliases": [
+    "美浦波旁",
+    "ミホノブルボン",
+    "mihono bourbon"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "琵琶晨光",
+   "aliases": [
+    "琵琶晨光",
+    "ビワハヤヒデ",
+    "biwa hayahide"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "成田白仁",
+   "aliases": [
+    "成田白仁",
+    "ナリタブライアン",
+    "narita brian"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "优秀素质",
+   "aliases": [
+    "优秀素质",
+    "ナイスネイチャ",
+    "nice nature"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "帝王光辉",
+   "aliases": [
+    "帝王光辉",
+    "キングヘイロー",
+    "king halo"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "目白赖恩",
+   "aliases": [
+    "目白赖恩",
+    "メジロライアン",
+    "mejiro ryan"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "目白多伯",
+   "aliases": [
+    "目白多伯",
+    "メジロドーベル",
+    "mejiro dober"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "目白光明",
+   "aliases": [
+    "目白光明",
+    "メジロブライト",
+    "mejiro bright"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "目白阿尔丹",
+   "aliases": [
+    "目白阿尔丹",
+    "メジロアルダン",
+    "mejiro ardan"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "樱花进王",
+   "aliases": [
+    "樱花进王",
+    "サクラバクシンオー",
+    "sakura bakushin o"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "北部玄驹",
+   "aliases": [
+    "北部玄驹",
+    "キタサンブラック",
+    "kitasan black"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "里见光钻",
+   "aliases": [
+    "里见光钻",
+    "サトノダイヤモンド",
+    "satono diamond"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "高尚骏逸",
+   "aliases": [
+    "高尚骏逸",
+    "シュヴァルグラン",
+    "cheval grand"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "黄金巨匠",
+   "aliases": [
+    "黄金巨匠",
+    "オルフェーヴル",
+    "orfevre"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "大鸣大放",
+   "aliases": [
+    "大鸣大放",
+    "ドゥラメンテ",
+    "duramente"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "骏川手纲",
+   "aliases": [
+    "骏川手纲",
+    "駿川たづな",
+    "tazuna"
+   ]
+  },
+  {
+   "work": "赛马娘Pretty Derby",
+   "character": "桐生院葵",
+   "aliases": [
+    "桐生院葵",
+    "桐生院アオイ",
+    "aoi kiryuin"
+   ]
+  },
+  {
+   "work": "碧蓝幻想",
+   "character": "姬塔",
+   "aliases": [
+    "姬塔",
+    "姬塔酱",
+    "ジータ",
+    "djeeta",
+    "じーた"
+   ]
+  },
+  {
+   "work": "碧蓝幻想",
+   "character": "娜露梅",
+   "aliases": [
+    "娜露梅",
+    "娜露梅亚",
+    "ナルメア",
+    "narmaya"
+   ]
+  },
+  {
+   "work": "碧蓝幻想",
+   "character": "露莉亚",
+   "aliases": [
+    "露莉亚",
+    "露莉亞",
+    "ルリア",
+    "lyria"
+   ]
+  },
+  {
+   "work": "碧蓝幻想",
+   "character": "卡塔莉娜",
+   "aliases": [
+    "卡塔莉娜",
+    "カタリナ",
+    "katalina"
+   ]
+  },
+  {
+   "work": "碧蓝幻想",
+   "character": "罗塞塔",
+   "aliases": [
+    "罗塞塔",
+    "ロゼッタ",
+    "rosetta"
+   ]
+  },
+  {
+   "work": "碧蓝幻想",
+   "character": "泽塔",
+   "aliases": [
+    "泽塔",
+    "ゼタ",
+    "zeta"
+   ]
+  },
+  {
+   "work": "碧蓝幻想",
+   "character": "巴萨拉卡",
+   "aliases": [
+    "巴萨拉卡",
+    "バザラガ",
+    "bazaraga"
+   ]
+  },
+  {
+   "work": "碧蓝幻想",
+   "character": "索利兹",
+   "aliases": [
+    "索利兹",
+    "ソリッズ",
+    "soriz"
+   ]
+  },
+  {
+   "work": "碧蓝幻想",
+   "character": "伊欧",
+   "aliases": [
+    "伊欧",
+    "イオ",
+    "io（グラブル）"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "凯露",
+   "aliases": [
+    "凯露",
+    "凱露",
+    "キャル",
+    "karyl",
+    "kyaru"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "可可萝",
+   "aliases": [
+    "可可萝",
+    "コッコロ",
+    "kokkoro"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "佩可莉姆",
+   "aliases": [
+    "佩可莉姆",
+    "ペコリーヌ",
+    "pecorine"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "优衣",
+   "aliases": [
+    "优衣",
+    "ユイ",
+    "yui（プリコネ）"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "日和",
+   "aliases": [
+    "日和",
+    "ヒヨリ",
+    "hiyori"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "怜",
+   "aliases": [
+    "怜",
+    "レイ",
+    "rei（プリコネ）"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "镜华",
+   "aliases": [
+    "镜华",
+    "キョウカ",
+    "kyouka"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "咲恋",
+   "aliases": [
+    "咲恋",
+    "サレン",
+    "saren"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "香澄",
+   "aliases": [
+    "香澄",
+    "カスミ",
+    "kasumi（プリコネ）"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "美美",
+   "aliases": [
+    "美美",
+    "ミミ",
+    "mimi（プリコネ）"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "未奏希",
+   "aliases": [
+    "未奏希",
+    "ミソギ",
+    "misogi"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "似似花",
+   "aliases": [
+    "似似花",
+    "ネネカ",
+    "neneka"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "克里斯提娜",
+   "aliases": [
+    "克里斯提娜",
+    "クリスティーナ",
+    "christina"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "矛依未",
+   "aliases": [
+    "矛依未",
+    "ムイミ",
+    "muimi"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "真琴",
+   "aliases": [
+    "真琴",
+    "マコト",
+    "makoto（プリコネ）"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "香织",
+   "aliases": [
+    "香织",
+    "カオリ",
+    "kaori（プリコネ）"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "忍",
+   "aliases": [
+    "忍（プリコネ）",
+    "シノブ"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "宫子",
+   "aliases": [
+    "宫子",
+    "ミヤコ",
+    "miyako（プリコネ）"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "纺希",
+   "aliases": [
+    "纺希",
+    "ツムギ",
+    "tsumugi"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "静流",
+   "aliases": [
+    "静流",
+    "シズル",
+    "shizuru"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "璃乃",
+   "aliases": [
+    "璃乃",
+    "リノ",
+    "rino"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "惠理子",
+   "aliases": [
+    "惠理子",
+    "エリコ",
+    "eriko"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "优妮",
+   "aliases": [
+    "优妮",
+    "ユニ",
+    "yuni"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "爱梅斯",
+   "aliases": [
+    "爱梅斯",
+    "アメス",
+    "ames"
+   ]
+  },
+  {
+   "work": "公主连结Re:Dive",
+   "character": "拉比林斯达",
+   "aliases": [
+    "拉比林斯达",
+    "ラビリスタ",
+    "rabirista"
+   ]
+  },
+  {
+   "work": "为美好的世界献上祝福！",
+   "character": "惠惠",
+   "aliases": [
+    "惠惠",
+    "めぐみん",
+    "メグミン",
+    "megumin"
+   ]
+  },
+  {
+   "work": "为美好的世界献上祝福！",
+   "character": "阿库娅",
+   "aliases": [
+    "阿库娅",
+    "アクア",
+    "aqua"
+   ],
+   "avoid": [
+    "hololive",
+    "ホロライブ",
+    "chloe",
+    "クロヱ",
+    "sakamata",
+    "沙花叉",
+    "kashokusei",
+    "minato",
+    "みなと",
+    "湊",
+    "凑"
+   ]
+  },
+  {
+   "work": "为美好的世界献上祝福！",
+   "character": "达克妮斯",
+   "aliases": [
+    "达克妮斯",
+    "ダクネス",
+    "darkness（このすば）"
+   ]
+  },
+  {
+   "work": "为美好的世界献上祝福！",
+   "character": "悠悠",
+   "aliases": [
+    "悠悠",
+    "ゆんゆん",
+    "yunyun"
+   ]
+  },
+  {
+   "work": "为美好的世界献上祝福！",
+   "character": "维兹",
+   "aliases": [
+    "维兹",
+    "ウィズ",
+    "wiz（このすば）"
+   ]
+  },
+  {
+   "work": "为美好的世界献上祝福！",
+   "character": "和真",
+   "aliases": [
+    "和真",
+    "カズマ",
+    "kazuma"
+   ]
+  },
+  {
+   "work": "葬送的芙莉莲",
+   "character": "芙莉莲",
+   "aliases": [
+    "芙莉莲",
+    "芙莉蓮",
+    "フリーレン",
+    "frieren"
+   ]
+  },
+  {
+   "work": "葬送的芙莉莲",
+   "character": "菲伦",
+   "aliases": [
+    "菲伦",
+    "フェルン",
+    "fern"
+   ]
+  },
+  {
+   "work": "葬送的芙莉莲",
+   "character": "尤贝尔",
+   "aliases": [
+    "尤贝尔",
+    "ユーベル",
+    "übel",
+    "ubel"
+   ]
+  },
+  {
+   "work": "葬送的芙莉莲",
+   "character": "阿乌拉",
+   "aliases": [
+    "阿乌拉",
+    "アウラ",
+    "aura（フリーレン）"
+   ]
+  },
+  {
+   "work": "葬送的芙莉莲",
+   "character": "赛丽艾",
+   "aliases": [
+    "赛丽艾",
+    "ゼーリエ",
+    "serie"
+   ]
+  },
+  {
+   "work": "葬送的芙莉莲",
+   "character": "辛美尔",
+   "aliases": [
+    "辛美尔",
+    "ヒンメル",
+    "himmel"
+   ]
+  },
+  {
+   "work": "葬送的芙莉莲",
+   "character": "海塔",
+   "aliases": [
+    "海塔",
+    "ハイター",
+    "heiter"
+   ]
+  },
+  {
+   "work": "葬送的芙莉莲",
+   "character": "艾泽",
+   "aliases": [
+    "艾泽",
+    "アイゼン",
+    "eisen"
+   ]
+  },
+  {
+   "work": "葬送的芙莉莲",
+   "character": "修塔尔克",
+   "aliases": [
+    "修塔尔克",
+    "シュタルク",
+    "stark"
+   ]
+  },
+  {
+   "work": "葬送的芙莉莲",
+   "character": "赞因",
+   "aliases": [
+    "赞因",
+    "ザイン",
+    "sein"
+   ]
+  },
+  {
+   "work": "【我推的孩子】",
+   "character": "星野爱",
+   "aliases": [
+    "星野爱",
+    "星野愛",
+    "星野アイ",
+    "hoshino ai"
+   ]
+  },
+  {
+   "work": "【我推的孩子】",
+   "character": "星野露比",
+   "aliases": [
+    "星野露比",
+    "星野ルビー",
+    "露比",
+    "ruby（推しの子）"
+   ]
+  },
+  {
+   "work": "【我推的孩子】",
+   "character": "星野阿库亚",
+   "aliases": [
+    "星野阿库亚",
+    "星野アクア",
+    "阿库亚"
+   ]
+  },
+  {
+   "work": "【我推的孩子】",
+   "character": "有马加奈",
+   "aliases": [
+    "有马加奈",
+    "有馬かな",
+    "加奈",
+    "kana（推しの子）"
+   ]
+  },
+  {
+   "work": "【我推的孩子】",
+   "character": "黑川茜",
+   "aliases": [
+    "黑川茜",
+    "黒川あかね",
+    "あかね（推しの子）"
+   ]
+  },
+  {
+   "work": "【我推的孩子】",
+   "character": "MEM啾",
+   "aliases": [
+    "mem啾",
+    "memちょ"
+   ]
+  },
+  {
+   "work": "电锯人",
+   "character": "玛奇玛",
+   "aliases": [
+    "玛奇玛",
+    "マキマ",
+    "makima"
+   ]
+  },
+  {
+   "work": "电锯人",
+   "character": "电次",
+   "aliases": [
+    "电次",
+    "デンジ",
+    "denji"
+   ]
+  },
+  {
+   "work": "电锯人",
+   "character": "帕瓦",
+   "aliases": [
+    "帕瓦",
+    "パワー（チェンソーマン）"
+   ]
+  },
+  {
+   "work": "电锯人",
+   "character": "蕾塞",
+   "aliases": [
+    "蕾塞",
+    "レゼ",
+    "reze"
+   ]
+  },
+  {
+   "work": "电锯人",
+   "character": "东山小红",
+   "aliases": [
+    "东山小红",
+    "東山コベニ",
+    "コベニ",
+    "kobeni"
+   ]
+  },
+  {
+   "work": "电锯人",
+   "character": "姬野",
+   "aliases": [
+    "姬野",
+    "姫野",
+    "himeno"
+   ]
+  },
+  {
+   "work": "鬼灭之刃",
+   "character": "灶门祢豆子",
+   "aliases": [
+    "灶门祢豆子",
+    "竈門禰豆子",
+    "祢豆子",
+    "禰豆子",
+    "ねずこ",
+    "nezuko"
+   ]
+  },
+  {
+   "work": "鬼灭之刃",
+   "character": "灶门炭治郎",
+   "aliases": [
+    "灶门炭治郎",
+    "竈門炭治郎",
+    "炭治郎",
+    "tanjirou"
+   ]
+  },
+  {
+   "work": "鬼灭之刃",
+   "character": "我妻善逸",
+   "aliases": [
+    "我妻善逸",
+    "善逸",
+    "zenitsu"
+   ]
+  },
+  {
+   "work": "鬼灭之刃",
+   "character": "嘴平伊之助",
+   "aliases": [
+    "嘴平伊之助",
+    "伊之助",
+    "inosuke"
+   ]
+  },
+  {
+   "work": "鬼灭之刃",
+   "character": "蝴蝶忍",
+   "aliases": [
+    "蝴蝶忍",
+    "胡蝶しのぶ",
+    "しのぶ（鬼滅）",
+    "shinobu（鬼滅）"
+   ]
+  },
+  {
+   "work": "鬼灭之刃",
+   "character": "甘露寺蜜璃",
+   "aliases": [
+    "甘露寺蜜璃",
+    "蜜璃",
+    "mitsuri"
+   ]
+  },
+  {
+   "work": "咒术回战",
+   "character": "五条悟",
+   "aliases": [
+    "五条悟",
+    "五條悟",
+    "五条",
+    "gojo",
+    "gojou"
+   ]
+  },
+  {
+   "work": "咒术回战",
+   "character": "虎杖悠仁",
+   "aliases": [
+    "虎杖悠仁",
+    "虎杖",
+    "itadori"
+   ]
+  },
+  {
+   "work": "咒术回战",
+   "character": "伏黑惠",
+   "aliases": [
+    "伏黑惠",
+    "伏黒恵",
+    "伏黑",
+    "megumi（呪術）"
+   ]
+  },
+  {
+   "work": "咒术回战",
+   "character": "钉崎野蔷薇",
+   "aliases": [
+    "钉崎野蔷薇",
+    "釘崎野薔薇",
+    "钉崎",
+    "nobara"
+   ]
+  },
+  {
+   "work": "咒术回战",
+   "character": "禅院真希",
+   "aliases": [
+    "禅院真希",
+    "真希",
+    "maki（呪術）"
+   ]
+  },
+  {
+   "work": "咒术回战",
+   "character": "七海建人",
+   "aliases": [
+    "七海建人",
+    "七海",
+    "nanami"
+   ]
+  },
+  {
+   "work": "咒术回战",
+   "character": "两面宿傩",
+   "aliases": [
+    "两面宿傩",
+    "両面宿儺",
+    "宿傩",
+    "sukuna"
+   ]
+  },
+  {
+   "work": "Re:从零开始的异世界生活",
+   "character": "雷姆",
+   "aliases": [
+    "雷姆",
+    "レム",
+    "rem（リゼロ）"
+   ]
+  },
+  {
+   "work": "Re:从零开始的异世界生活",
+   "character": "拉姆",
+   "aliases": [
+    "拉姆",
+    "ラム",
+    "ram（リゼロ）"
+   ]
+  },
+  {
+   "work": "Re:从零开始的异世界生活",
+   "character": "爱蜜莉雅",
+   "aliases": [
+    "爱蜜莉雅",
+    "エミリア",
+    "emilia"
+   ]
+  },
+  {
+   "work": "Re:从零开始的异世界生活",
+   "character": "碧翠丝",
+   "aliases": [
+    "碧翠丝",
+    "ベアトリス",
+    "beatrice"
+   ]
+  },
+  {
+   "work": "Re:从零开始的异世界生活",
+   "character": "艾姬多娜",
+   "aliases": [
+    "艾姬多娜",
+    "エキドナ",
+    "echidna"
+   ]
+  },
+  {
+   "work": "Re:从零开始的异世界生活",
+   "character": "菲鲁特",
+   "aliases": [
+    "菲鲁特",
+    "フェルト",
+    "felt"
+   ]
+  },
+  {
+   "work": "刀剑神域",
+   "character": "亚丝娜",
+   "aliases": [
+    "亚丝娜",
+    "亞絲娜",
+    "结城明日奈",
+    "結城明日奈",
+    "asuna（sao）"
+   ]
+  },
+  {
+   "work": "刀剑神域",
+   "character": "桐人",
+   "aliases": [
+    "桐人",
+    "桐谷和人",
+    "kirito"
+   ]
+  },
+  {
+   "work": "刀剑神域",
+   "character": "诗乃",
+   "aliases": [
+    "诗乃",
+    "シノン",
+    "sinon"
+   ]
+  },
+  {
+   "work": "刀剑神域",
+   "character": "优吉欧",
+   "aliases": [
+    "优吉欧",
+    "ユージオ",
+    "eugeo"
+   ]
+  },
+  {
+   "work": "新世纪福音战士",
+   "character": "绫波丽",
+   "aliases": [
+    "绫波丽",
+    "綾波レイ",
+    "绫波零",
+    "rei ayanami"
+   ]
+  },
+  {
+   "work": "新世纪福音战士",
+   "character": "明日香",
+   "aliases": [
+    "明日香",
+    "アスカ",
+    "asuka",
+    "惣流・アスカ",
+    "式波・アスカ"
+   ]
+  },
+  {
+   "work": "新世纪福音战士",
+   "character": "真希波",
+   "aliases": [
+    "真希波",
+    "真希波・マリ",
+    "マリ（エヴァ）"
+   ]
+  },
+  {
+   "work": "新世纪福音战士",
+   "character": "葛城美里",
+   "aliases": [
+    "葛城美里",
+    "葛城ミサト",
+    "ミサト",
+    "misato"
+   ]
+  },
+  {
+   "work": "新世纪福音战士",
+   "character": "碇真嗣",
+   "aliases": [
+    "碇真嗣",
+    "碇シンジ",
+    "シンジ",
+    "shinji"
+   ]
+  },
+  {
+   "work": "新世纪福音战士",
+   "character": "渚薰",
+   "aliases": [
+    "渚薰",
+    "渚カヲル",
+    "カヲル",
+    "kaworu"
+   ]
+  },
+  {
+   "work": "魔法少女小圆",
+   "character": "鹿目圆",
+   "aliases": [
+    "鹿目圆",
+    "鹿目まどか",
+    "まどか",
+    "madoka"
+   ]
+  },
+  {
+   "work": "魔法少女小圆",
+   "character": "晓美焰",
+   "aliases": [
+    "晓美焰",
+    "暁美ほむら",
+    "ほむら",
+    "homura"
+   ]
+  },
+  {
+   "work": "魔法少女小圆",
+   "character": "美树沙耶香",
+   "aliases": [
+    "美树沙耶香",
+    "美樹さやか",
+    "さやか",
+    "sayaka"
+   ]
+  },
+  {
+   "work": "魔法少女小圆",
+   "character": "佐仓杏子",
+   "aliases": [
+    "佐仓杏子",
+    "佐倉杏子",
+    "杏子（まどか）",
+    "kyoko（まどか）"
+   ]
+  },
+  {
+   "work": "魔法少女小圆",
+   "character": "巴麻美",
+   "aliases": [
+    "巴麻美",
+    "麻美",
+    "mami（まどか）"
+   ]
+  },
+  {
+   "work": "魔法少女小圆",
+   "character": "丘比",
+   "aliases": [
+    "丘比",
+    "キュゥべえ",
+    "kyubey",
+    "qb（まどか）"
+   ]
+  },
+  {
+   "work": "凉宫春日的忧郁",
+   "character": "凉宫春日",
+   "aliases": [
+    "凉宫春日",
+    "涼宮ハルヒ",
+    "ハルヒ",
+    "haruhi"
+   ]
+  },
+  {
+   "work": "凉宫春日的忧郁",
+   "character": "长门有希",
+   "aliases": [
+    "长门有希",
+    "長門有希",
+    "有希（ハルヒ）",
+    "yuki（ハルヒ）"
+   ]
+  },
+  {
+   "work": "凉宫春日的忧郁",
+   "character": "朝比奈实玖瑠",
+   "aliases": [
+    "朝比奈实玖瑠",
+    "朝比奈みくる",
+    "みくる",
+    "mikuru"
+   ]
+  },
+  {
+   "work": "凉宫春日的忧郁",
+   "character": "朝仓凉子",
+   "aliases": [
+    "朝仓凉子",
+    "朝倉涼子",
+    "ryoko（ハルヒ）"
+   ]
+  },
+  {
+   "work": "凉宫春日的忧郁",
+   "character": "古泉一树",
+   "aliases": [
+    "古泉一树",
+    "古泉一樹",
+    "koizumi"
+   ]
+  },
+  {
+   "work": "某科学的超电磁炮",
+   "character": "御坂美琴",
+   "aliases": [
+    "御坂美琴",
+    "美琴",
+    "みこと",
+    "mikoto",
+    "misaka mikoto"
+   ]
+  },
+  {
+   "work": "某科学的超电磁炮",
+   "character": "白井黑子",
+   "aliases": [
+    "白井黑子",
+    "黒子（超電磁砲）",
+    "kuroko（超電磁砲）"
+   ]
+  },
+  {
+   "work": "某科学的超电磁炮",
+   "character": "食蜂操祈",
+   "aliases": [
+    "食蜂操祈",
+    "操祈",
+    "食蜂",
+    "misaki（超電磁砲）"
+   ]
+  },
+  {
+   "work": "某科学的超电磁炮",
+   "character": "佐天泪子",
+   "aliases": [
+    "佐天泪子",
+    "佐天涙子",
+    "泪子",
+    "ruiko"
+   ]
+  },
+  {
+   "work": "某科学的超电磁炮",
+   "character": "初春饰利",
+   "aliases": [
+    "初春饰利",
+    "初春飾利",
+    "初春（超電磁砲）",
+    "uiharu"
+   ]
+  },
+  {
+   "work": "约会大作战",
+   "character": "夜刀神十香",
+   "aliases": [
+    "夜刀神十香",
+    "十香",
+    "toka",
+    "tohka"
+   ]
+  },
+  {
+   "work": "约会大作战",
+   "character": "时崎狂三",
+   "aliases": [
+    "时崎狂三",
+    "時崎狂三",
+    "狂三",
+    "kurumi"
+   ]
+  },
+  {
+   "work": "约会大作战",
+   "character": "鸢一折纸",
+   "aliases": [
+    "鸢一折纸",
+    "鳶一折紙",
+    "折纸",
+    "origami"
+   ]
+  },
+  {
+   "work": "约会大作战",
+   "character": "四糸乃",
+   "aliases": [
+    "四糸乃",
+    "よしの",
+    "yoshino（デート）"
+   ]
+  },
+  {
+   "work": "约会大作战",
+   "character": "五河琴里",
+   "aliases": [
+    "五河琴里",
+    "琴里",
+    "kotori（デート）"
+   ]
+  },
+  {
+   "work": "五等分的新娘",
+   "character": "中野一花",
+   "aliases": [
+    "中野一花",
+    "一花（五等分）",
+    "ichika"
+   ]
+  },
+  {
+   "work": "五等分的新娘",
+   "character": "中野二乃",
+   "aliases": [
+    "中野二乃",
+    "二乃",
+    "nino"
+   ]
+  },
+  {
+   "work": "五等分的新娘",
+   "character": "中野三玖",
+   "aliases": [
+    "中野三玖",
+    "三玖",
+    "miku（五等分）"
+   ]
+  },
+  {
+   "work": "五等分的新娘",
+   "character": "中野四叶",
+   "aliases": [
+    "中野四叶",
+    "中野四葉",
+    "四叶",
+    "よつば",
+    "yotsuba"
+   ]
+  },
+  {
+   "work": "五等分的新娘",
+   "character": "中野五月",
+   "aliases": [
+    "中野五月",
+    "五月（五等分）",
+    "itsuki"
+   ]
+  },
+  {
+   "work": "辉夜大小姐想让我告白",
+   "character": "四宫辉夜",
+   "aliases": [
+    "四宫辉夜",
+    "四宮かぐや",
+    "四宫",
+    "shinomiya kaguya"
+   ]
+  },
+  {
+   "work": "辉夜大小姐想让我告白",
+   "character": "藤原千花",
+   "aliases": [
+    "藤原千花",
+    "千花",
+    "ちか",
+    "chika（かぐや様）"
+   ]
+  },
+  {
+   "work": "辉夜大小姐想让我告白",
+   "character": "早坂爱",
+   "aliases": [
+    "早坂爱",
+    "早坂愛",
+    "早坂",
+    "はやさか",
+    "hayasaka"
+   ]
+  },
+  {
+   "work": "辉夜大小姐想让我告白",
+   "character": "白银御行",
+   "aliases": [
+    "白银御行",
+    "白銀御行",
+    "御行",
+    "miyuki"
+   ]
+  },
+  {
+   "work": "辉夜大小姐想让我告白",
+   "character": "石上优",
+   "aliases": [
+    "石上优",
+    "石上優",
+    "ishigami"
+   ]
+  },
+  {
+   "work": "辉夜大小姐想让我告白",
+   "character": "伊井野弥子",
+   "aliases": [
+    "伊井野弥子",
+    "伊井野ミコ",
+    "弥子",
+    "miko（かぐや様）"
+   ]
+  },
+  {
+   "work": "更衣人偶坠入爱河",
+   "character": "喜多川海梦",
+   "aliases": [
+    "喜多川海梦",
+    "喜多川海夢",
+    "海梦",
+    "kitagawa marin",
+    "marin kitagawa",
+    "marin",
+    "海夢"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "高松灯",
+   "aliases": [
+    "高松灯",
+    "高松燈",
+    "ともり",
+    "tomori",
+    "takamatsu tomori"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "千早爱音",
+   "aliases": [
+    "千早爱音",
+    "千早愛音",
+    "あのん",
+    "anon",
+    "chihaya anon"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "要乐奈",
+   "aliases": [
+    "要乐奈",
+    "要楽奈",
+    "楽奈",
+    "らな",
+    "rana"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "长崎爽世",
+   "aliases": [
+    "长崎爽世",
+    "長崎そよ",
+    "爽世",
+    "そよ",
+    "soyo"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "椎名立希",
+   "aliases": [
+    "椎名立希",
+    "立希",
+    "たき",
+    "taki"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "丰川祥子",
+   "aliases": [
+    "丰川祥子",
+    "豊川祥子",
+    "祥子",
+    "さきこ",
+    "sakiko"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "若叶睦",
+   "aliases": [
+    "若叶睦",
+    "若葉睦",
+    "むつみ",
+    "mutsumi（バンドリ）"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "三角初华",
+   "aliases": [
+    "三角初华",
+    "三角初華",
+    "初华",
+    "ういか",
+    "uika"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "八幡海铃",
+   "aliases": [
+    "八幡海铃",
+    "八幡海鈴",
+    "海铃",
+    "うみり",
+    "umiri"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "祐天寺若麦",
+   "aliases": [
+    "祐天寺若麦",
+    "祐天寺にゃむ",
+    "若麦",
+    "にゃむ",
+    "nyamu"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "户山香澄",
+   "aliases": [
+    "户山香澄",
+    "戸山香澄",
+    "香澄（バンドリ）",
+    "kasumi（バンドリ）"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "凑友希那",
+   "aliases": [
+    "凑友希那",
+    "湊友希那",
+    "友希那",
+    "yukina"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "冰川纱夜",
+   "aliases": [
+    "冰川纱夜",
+    "氷川紗夜",
+    "纱夜",
+    "紗夜"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "今井莉莎",
+   "aliases": [
+    "今井莉莎",
+    "今井リサ",
+    "莉莎",
+    "lisa（バンドリ）"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "宇田川亚子",
+   "aliases": [
+    "宇田川亚子",
+    "宇田川あこ",
+    "亚子",
+    "ako"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "白金燐子",
+   "aliases": [
+    "白金燐子",
+    "燐子",
+    "rinrin"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "弦卷心",
+   "aliases": [
+    "弦卷心",
+    "弦巻こころ",
+    "ここ（バンドリ）",
+    "kokoro（バンドリ）"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "濑田薰",
+   "aliases": [
+    "濑田薰",
+    "瀬田薫",
+    "薰（バンドリ）",
+    "kaoru（バンドリ）"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "美竹兰",
+   "aliases": [
+    "美竹兰",
+    "美竹蘭",
+    "兰（バンドリ）",
+    "ran（バンドリ）"
+   ]
+  },
+  {
+   "work": "BanG Dream!",
+   "character": "丸山彩",
+   "aliases": [
+    "丸山彩",
+    "彩（バンドリ）",
+    "aya（バンドリ）"
+   ]
+  },
+  {
+   "work": "赛博朋克：边缘行者",
+   "character": "露西",
+   "aliases": [
+    "露西（赛博朋克）",
+    "lucy（edgerunners）"
+   ],
+   "short_aliases": [
+    "露西",
+    "lucy"
+   ],
+   "context": [
+    "赛博朋克",
+    "邊緣行者",
+    "边缘行者",
+    "cyberpunk",
+    "edgerunners",
+    "rebecca",
+    "瑞贝卡",
+    "david",
+    "大卫",
+    "夜之城"
+   ]
+  },
+  {
+   "work": "赛博朋克：边缘行者",
+   "character": "瑞贝卡",
+   "aliases": [
+    "瑞贝卡",
+    "レベッカ",
+    "rebecca"
+   ]
+  },
+  {
+   "work": "赛博朋克：边缘行者",
+   "character": "大卫·马丁内斯",
+   "aliases": [
+    "大卫·马丁内斯",
+    "大衛·馬丁內斯",
+    "david martinez"
+   ]
+  },
+  {
+   "work": "赛博朋克：边缘行者",
+   "character": "曼恩",
+   "aliases": [
+    "曼恩",
+    "マイン",
+    "maine（エッジランナーズ）"
+   ]
+  },
+  {
+   "work": "赛博朋克：边缘行者",
+   "character": "多莉欧",
+   "aliases": [
+    "多莉欧",
+    "ドリオ",
+    "dorio"
+   ]
+  },
+  {
+   "work": "赛博朋克：边缘行者",
+   "character": "琦薇",
+   "aliases": [
+    "琦薇",
+    "キーウィ",
+    "kiwi（エッジランナーズ）"
+   ]
+  },
+  {
+   "work": "赛博朋克：边缘行者",
+   "character": "皮拉",
+   "aliases": [
+    "皮拉",
+    "ピラル",
+    "pilar"
+   ]
+  },
+  {
+   "work": "赛博朋克：边缘行者",
+   "character": "法尔科",
+   "aliases": [
+    "法尔科",
+    "ファルコ",
+    "falco（エッジランナーズ）"
+   ]
+  },
+  {
+   "work": "尼尔：自动人形",
+   "character": "2B",
+   "aliases": [
+    "2b",
+    "寄叶二号b型",
+    "ヨルハ二号b型",
+    "yorha no.2 type b",
+    "yorha 2b"
+   ]
+  },
+  {
+   "work": "尼尔：自动人形",
+   "character": "9S",
+   "aliases": [
+    "9s",
+    "寄叶九号s型",
+    "ヨルハ九号s型",
+    "yorha no.9 type s"
+   ]
+  },
+  {
+   "work": "尼尔：自动人形",
+   "character": "A2",
+   "aliases": [
+    "a2",
+    "寄叶a型二号",
+    "ヨルハa型二号",
+    "yorha type a no.2"
+   ]
+  },
+  {
+   "work": "最终幻想VII",
+   "character": "蒂法",
+   "aliases": [
+    "蒂法",
+    "ティファ",
+    "tifa",
+    "tifa lockhart"
+   ]
+  },
+  {
+   "work": "最终幻想VII",
+   "character": "爱丽丝·盖恩斯巴勒",
+   "aliases": [
+    "爱丽丝·盖恩斯巴勒",
+    "爱丽丝·盖恩斯巴勒",
+    "エアリス",
+    "aerith",
+    "aeris"
+   ]
+  },
+  {
+   "work": "最终幻想VII",
+   "character": "尤菲",
+   "aliases": [
+    "尤菲",
+    "ユフィ",
+    "yuffie"
+   ]
+  },
+  {
+   "work": "最终幻想VII",
+   "character": "克劳德",
+   "aliases": [
+    "克劳德",
+    "クラウド",
+    "cloud strife"
+   ]
+  },
+  {
+   "work": "最终幻想VII",
+   "character": "萨菲罗斯",
+   "aliases": [
+    "萨菲罗斯",
+    "セフィロス",
+    "sephiroth"
+   ]
+  },
+  {
+   "work": "最终幻想X",
+   "character": "尤娜",
+   "aliases": [
+    "尤娜",
+    "ユウナ",
+    "yuna（ff10）"
+   ]
+  },
+  {
+   "work": "最终幻想X",
+   "character": "提达",
+   "aliases": [
+    "提达",
+    "ティーダ",
+    "tidus"
+   ]
+  },
+  {
+   "work": "塞尔达传说",
+   "character": "塞尔达",
+   "aliases": [
+    "塞尔达",
+    "薩爾達",
+    "ゼルダ",
+    "zelda"
+   ]
+  },
+  {
+   "work": "塞尔达传说",
+   "character": "林克",
+   "aliases": [
+    "林克",
+    "リンク",
+    "link（ゼルダ）"
+   ]
+  },
+  {
+   "work": "塞尔达传说",
+   "character": "米法",
+   "aliases": [
+    "米法",
+    "ミファ",
+    "mipha"
+   ]
+  },
+  {
+   "work": "塞尔达传说",
+   "character": "乌尔波扎",
+   "aliases": [
+    "乌尔波扎",
+    "ウルボザ",
+    "urbosa"
+   ]
+  },
+  {
+   "work": "塞尔达传说",
+   "character": "力巴尔",
+   "aliases": [
+    "力巴尔",
+    "リーバル",
+    "revali"
+   ]
+  },
+  {
+   "work": "塞尔达传说",
+   "character": "达尔克尔",
+   "aliases": [
+    "达尔克尔",
+    "ダルケル",
+    "daruk"
+   ]
+  },
+  {
+   "work": "塞尔达传说",
+   "character": "露珠",
+   "aliases": [
+    "露珠",
+    "ルージュ",
+    "riju"
+   ]
+  },
+  {
+   "work": "塞尔达传说",
+   "character": "普尔亚",
+   "aliases": [
+    "普尔亚",
+    "プルア",
+    "purah"
+   ]
+  },
+  {
+   "work": "塞尔达传说",
+   "character": "帕雅",
+   "aliases": [
+    "帕雅",
+    "パヤ",
+    "paya"
+   ]
+  },
+  {
+   "work": "精灵宝可梦",
+   "character": "莉莉艾",
+   "aliases": [
+    "莉莉艾",
+    "リーリエ",
+    "lillie（ポケモン）"
+   ]
+  },
+  {
+   "work": "精灵宝可梦",
+   "character": "小霞",
+   "aliases": [
+    "小霞",
+    "カスミ（ポケモン）",
+    "misty（ポケモン）"
+   ]
+  },
+  {
+   "work": "精灵宝可梦",
+   "character": "小遥",
+   "aliases": [
+    "小遥",
+    "ハルカ（ポケモン）",
+    "may（ポケモン）"
+   ]
+  },
+  {
+   "work": "精灵宝可梦",
+   "character": "小光",
+   "aliases": [
+    "小光",
+    "ヒカリ（ポケモン）",
+    "dawn（ポケモン）"
+   ]
+  },
+  {
+   "work": "精灵宝可梦",
+   "character": "瑟蕾娜",
+   "aliases": [
+    "瑟蕾娜",
+    "セレナ（ポケモン）",
+    "serena（ポケモン）"
+   ]
+  },
+  {
+   "work": "精灵宝可梦",
+   "character": "玛俐",
+   "aliases": [
+    "玛俐",
+    "マリィ",
+    "marnie"
+   ]
+  },
+  {
+   "work": "精灵宝可梦",
+   "character": "彩豆",
+   "aliases": [
+    "彩豆",
+    "サイトウ",
+    "bea（ポケモン）"
+   ]
+  },
+  {
+   "work": "精灵宝可梦",
+   "character": "竹兰",
+   "aliases": [
+    "竹兰",
+    "シロナ",
+    "cynthia（ポケモン）"
+   ]
+  },
+  {
+   "work": "精灵宝可梦",
+   "character": "奇树",
+   "aliases": [
+    "奇树",
+    "キハダ",
+    "iono"
+   ]
+  },
+  {
+   "work": "精灵宝可梦",
+   "character": "妮莫",
+   "aliases": [
+    "妮莫",
+    "ネモ",
+    "nemona"
+   ]
+  },
+  {
+   "work": "街头霸王",
+   "character": "春丽",
+   "aliases": [
+    "春丽",
+    "春麗",
+    "チュンリー",
+    "chun-li",
+    "chunli"
+   ]
+  },
+  {
+   "work": "街头霸王",
+   "character": "嘉米",
+   "aliases": [
+    "嘉米",
+    "キャミィ",
+    "cammy"
+   ]
+  },
+  {
+   "work": "街头霸王",
+   "character": "朱莉",
+   "aliases": [
+    "朱莉",
+    "ジュリ",
+    "juri"
+   ]
+  },
+  {
+   "work": "街头霸王",
+   "character": "春日野樱",
+   "aliases": [
+    "春日野樱",
+    "春日野さくら",
+    "さくら（ストリートファイター）"
+   ]
+  },
+  {
+   "work": "守望先锋",
+   "character": "D.Va",
+   "aliases": [
+    "d.va",
+    "dva",
+    "ディーヴァ",
+    "宋哈娜",
+    "hana song"
+   ]
+  },
+  {
+   "work": "守望先锋",
+   "character": "猎空",
+   "aliases": [
+    "猎空",
+    "獵空",
+    "トレーサー",
+    "tracer"
+   ]
+  },
+  {
+   "work": "守望先锋",
+   "character": "黑百合",
+   "aliases": [
+    "黑百合",
+    "ウィドウメイカー",
+    "widowmaker"
+   ]
+  },
+  {
+   "work": "守望先锋",
+   "character": "雾子",
+   "aliases": [
+    "雾子",
+    "霧子",
+    "キリコ",
+    "kiriko"
+   ]
+  },
+  {
+   "work": "守望先锋",
+   "character": "天使",
+   "aliases": [
+    "天使（オーバーウォッチ）",
+    "マーシー（オーバーウォッチ）",
+    "mercy（オーバーウォッチ）"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "阿狸",
+   "aliases": [
+    "阿狸",
+    "アーリ",
+    "ahri"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "拉克丝",
+   "aliases": [
+    "拉克丝",
+    "拉克絲",
+    "ラックス",
+    "lux"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "金克丝",
+   "aliases": [
+    "金克丝",
+    "金克絲",
+    "ジンクス",
+    "jinx"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "锐雯",
+   "aliases": [
+    "锐雯",
+    "銳雯",
+    "リヴェン",
+    "riven"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "阿卡丽",
+   "aliases": [
+    "阿卡丽",
+    "阿卡麗",
+    "アカリ",
+    "akali"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "萨勒芬妮",
+   "aliases": [
+    "萨勒芬妮",
+    "薩勒芬妮",
+    "セラフィーン",
+    "seraphine"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "格温",
+   "aliases": [
+    "格温",
+    "關 Gwen",
+    "グウェン",
+    "gwen（lol）"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "妮蔻",
+   "aliases": [
+    "妮蔻",
+    "ニーコ",
+    "neeko"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "娑娜",
+   "aliases": [
+    "娑娜",
+    "ソナ",
+    "sona（lol）"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "卡莎",
+   "aliases": [
+    "卡莎",
+    "カイ＝サ",
+    "kai'sa",
+    "kaisa"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "厄运小姐",
+   "aliases": [
+    "厄运小姐",
+    "賞金恋娘",
+    "ミス・フォーチュン",
+    "miss fortune"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "卡蜜尔",
+   "aliases": [
+    "卡蜜尔",
+    "カミール",
+    "camille"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "菲奥娜",
+   "aliases": [
+    "菲奥娜",
+    "フィオラ",
+    "fiora"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "蕾欧娜",
+   "aliases": [
+    "蕾欧娜",
+    "レオナ",
+    "leona"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "黛安娜",
+   "aliases": [
+    "黛安娜",
+    "ダイアナ",
+    "diana（lol）"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "婕拉",
+   "aliases": [
+    "婕拉",
+    "ザイラ",
+    "zyra"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "辛德拉",
+   "aliases": [
+    "辛德拉",
+    "シンドラ",
+    "syndra"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "索拉卡",
+   "aliases": [
+    "索拉卡",
+    "ソラカ",
+    "soraka"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "莫甘娜",
+   "aliases": [
+    "莫甘娜",
+    "モルガナ",
+    "morgana"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "艾希",
+   "aliases": [
+    "艾希",
+    "アッシュ",
+    "ashe"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "迦娜",
+   "aliases": [
+    "迦娜",
+    "ジャンナ",
+    "janna"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "奥莉安娜",
+   "aliases": [
+    "奥莉安娜",
+    "オリアナ",
+    "orianna"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "塔莉垭",
+   "aliases": [
+    "塔莉垭",
+    "タリヤ",
+    "taliyah"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "卡西奥佩娅",
+   "aliases": [
+    "卡西奥佩娅",
+    "カシオペア",
+    "cassiopeia"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "伊莉丝",
+   "aliases": [
+    "伊莉丝",
+    "エリス",
+    "elise"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "乐芙兰",
+   "aliases": [
+    "乐芙兰",
+    "ルブラン",
+    "leblanc"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "千珏",
+   "aliases": [
+    "千珏",
+    "キンドレッド",
+    "kindred"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "艾瑞莉娅",
+   "aliases": [
+    "艾瑞莉娅",
+    "イレリア",
+    "irelia"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "卡莉丝塔",
+   "aliases": [
+    "卡莉丝塔",
+    "カリスタ",
+    "kalista"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "薇恩",
+   "aliases": [
+    "薇恩",
+    "ヴェイン",
+    "vayne"
+   ]
+  },
+  {
+   "work": "英雄联盟",
+   "character": "希维尔",
+   "aliases": [
+    "希维尔",
+    "シヴィア",
+    "sivir"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "貂蝉",
+   "aliases": [
+    "貂蝉",
+    "貂蟬",
+    "diaochan"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "妲己",
+   "aliases": [
+    "妲己",
+    "daji"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "王昭君",
+   "aliases": [
+    "王昭君",
+    "wang zhaojun"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "杨玉环",
+   "aliases": [
+    "杨玉环",
+    "杨玉环",
+    "yang yuhuan"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "西施",
+   "aliases": [
+    "西施（王者荣耀）",
+    "xi shi"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "上官婉儿",
+   "aliases": [
+    "上官婉儿",
+    "shangguan waner"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "公孙离",
+   "aliases": [
+    "公孙离",
+    "gongsun li"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "瑶",
+   "aliases": [
+    "瑶（王者荣耀）",
+    "yao（王者荣耀）"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "大乔",
+   "aliases": [
+    "大乔",
+    "大喬",
+    "da qiao"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "小乔",
+   "aliases": [
+    "小乔",
+    "小喬",
+    "xiao qiao"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "孙尚香",
+   "aliases": [
+    "孙尚香",
+    "孫尚香",
+    "sun shangxiang"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "花木兰",
+   "aliases": [
+    "花木兰",
+    "花木蘭",
+    "hua mulan"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "露娜",
+   "aliases": [
+    "露娜（王者荣耀）",
+    "luna（王者荣耀）"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "甄姬",
+   "aliases": [
+    "甄姬",
+    "zhen ji"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "安琪拉",
+   "aliases": [
+    "安琪拉",
+    "angela（王者荣耀）"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "蔡文姬",
+   "aliases": [
+    "蔡文姬",
+    "cai wenji"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "虞姬",
+   "aliases": [
+    "虞姬",
+    "yu ji"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "伽罗",
+   "aliases": [
+    "伽罗",
+    "jialuo"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "云缨",
+   "aliases": [
+    "云缨",
+    "yun ying"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "少司缘",
+   "aliases": [
+    "少司缘",
+    "shao siyuan"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "海月",
+   "aliases": [
+    "海月（王者荣耀）",
+    "hai yue"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "朵莉亚",
+   "aliases": [
+    "朵莉亚",
+    "dolia"
+   ]
+  },
+  {
+   "work": "王者荣耀",
+   "character": "姬小满",
+   "aliases": [
+    "姬小满",
+    "ji xiaoman"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "阿米娅",
+   "aliases": [
+    "阿米娅",
+    "アーミヤ",
+    "amiya"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "凯尔希",
+   "aliases": [
+    "凯尔希",
+    "ケルシー",
+    "kaltsit"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "陈",
+   "aliases": [
+    "陈（アークナイツ）",
+    "チェン（アークナイツ）",
+    "ch'en"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "能天使",
+   "aliases": [
+    "能天使",
+    "エクシア（アークナイツ）",
+    "exusiai"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "德克萨斯",
+   "aliases": [
+    "德克萨斯",
+    "テキサス（アークナイツ）",
+    "texas（アークナイツ）"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "拉普兰德",
+   "aliases": [
+    "拉普兰德",
+    "ラップランド",
+    "lappland"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "银灰",
+   "aliases": [
+    "银灰",
+    "シルバーアッシュ",
+    "silverash"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "史尔特尔",
+   "aliases": [
+    "史尔特尔",
+    "スルト（アークナイツ）",
+    "surtr"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "斯卡蒂",
+   "aliases": [
+    "斯卡蒂（明日方舟）",
+    "スカジ（アークナイツ）"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "幽灵鲨",
+   "aliases": [
+    "幽灵鲨",
+    "スぺクター",
+    "specter"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "塔露拉",
+   "aliases": [
+    "塔露拉",
+    "タルラ",
+    "talulah"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "泥岩",
+   "aliases": [
+    "泥岩",
+    "マッドロック",
+    "mudrock"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "艾雅法拉",
+   "aliases": [
+    "艾雅法拉",
+    "エイヤフィヤトラ",
+    "eyjafjalla"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "安洁莉娜",
+   "aliases": [
+    "安洁莉娜",
+    "アンジェリーナ",
+    "angelina（アークナイツ）"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "铃兰",
+   "aliases": [
+    "铃兰（アークナイツ）",
+    "スズラン",
+    "suzuran"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "临光",
+   "aliases": [
+    "临光",
+    "ニアール",
+    "nearl"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "鸿雪",
+   "aliases": [
+    "鸿雪",
+    "ポゼッション",
+    "pozyomka"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "提丰",
+   "aliases": [
+    "提丰",
+    "テュフォン",
+    "typhon"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "塑心",
+   "aliases": [
+    "塑心",
+    "ヴィルトゥオーサ",
+    "virtuosa"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "锏",
+   "aliases": [
+    "锏",
+    "デゲンブレヒャー",
+    "degenbrecher"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "逻各斯",
+   "aliases": [
+    "逻各斯",
+    "ロゴス",
+    "logos（アークナイツ）"
+   ]
+  },
+  {
+   "work": "明日方舟",
+   "character": "乌尔比安",
+   "aliases": [
+    "乌尔比安",
+    "ウルピス",
+    "ulpianus"
+   ]
+  },
+  {
+   "work": "碧蓝航线",
+   "character": "布雷默顿",
+   "aliases": [
+    "布雷默顿",
+    "ブレマートン",
+    "ブレマ",
+    "bremerton"
+   ]
+  },
+  {
+   "work": "碧蓝航线",
+   "character": "欧根亲王",
+   "aliases": [
+    "欧根亲王",
+    "歐根親王",
+    "プリンツ・オイゲン",
+    "プリンツ",
+    "prinz eugen",
+    "prinz"
+   ]
+  },
+  {
+   "work": "碧蓝航线",
+   "character": "奥克兰",
+   "aliases": [
+    "奥克兰（碧蓝航线）",
+    "オークランド",
+    "oakland"
+   ]
+  },
+  {
+   "work": "碧蓝航线",
+   "character": "企业",
+   "aliases": [
+    "企业（碧蓝航线）",
+    "エンタープライズ",
+    "enterprise（アズールレーン）"
+   ]
+  },
+  {
+   "work": "碧蓝航线",
+   "character": "绫波",
+   "aliases": [
+    "绫波（碧蓝航线）",
+    "アヤナミ"
+   ],
+   "short_aliases": [
+    "绫波",
+    "綾波",
+    "ayanami"
+   ],
+   "context": [
+    "azur lane",
+    "碧蓝航线",
+    "アズールレーン",
+    "azur",
+    "标枪",
+    "拉菲",
+    "独角兽",
+    "企业"
+   ]
+  },
+  {
+   "work": "崩坏3",
+   "character": "爱莉希雅",
+   "aliases": [
+    "爱莉希雅",
+    "愛莉希雅",
+    "エリシア",
+    "elysia"
+   ]
+  },
+  {
+   "work": "崩坏3",
+   "character": "梅比乌斯",
+   "aliases": [
+    "梅比乌斯",
+    "梅比烏斯",
+    "メビウス",
+    "mobius"
+   ]
+  },
+  {
+   "work": "崩坏3",
+   "character": "琪亚娜",
+   "aliases": [
+    "琪亚娜",
+    "琪亞娜",
+    "キアナ",
+    "kiana"
+   ]
+  },
+  {
+   "work": "崩坏3",
+   "character": "雷电芽衣",
+   "aliases": [
+    "雷电芽衣",
+    "雷電芽衣",
+    "芽衣",
+    "mei（崩壊3）"
+   ]
+  },
+  {
+   "work": "崩坏3",
+   "character": "布洛妮娅",
+   "aliases": [
+    "布洛妮娅（崩坏3）",
+    "ブローニャ（崩壊3）"
+   ]
+  },
+  {
+   "work": "Lycoris Recoil",
+   "character": "锦木千束",
+   "aliases": [
+    "锦木千束",
+    "錦木千束",
+    "千束",
+    "ちさと",
+    "chisato",
+    "nishikigi chisato"
+   ]
+  },
+  {
+   "work": "Lycoris Recoil",
+   "character": "井之上泷奈",
+   "aliases": [
+    "井之上泷奈",
+    "井ノ上たきな",
+    "泷奈",
+    "瀧奈",
+    "たきな",
+    "takina"
+   ]
+  },
+  {
+   "work": "我的英雄学院",
+   "character": "波动螺卷",
+   "aliases": [
+    "波动螺卷",
+    "波動ねじれ",
+    "ねじれちゃん",
+    "nejire hado",
+    "nejire"
+   ]
+  },
+  {
+   "work": "宇崎学妹想要玩！",
+   "character": "宇崎月",
+   "aliases": [
+    "宇崎月",
+    "宇崎つき",
+    "uzaki tsuki"
+   ]
+  },
+  {
+   "work": "莱莎的炼金工房",
+   "character": "莱莎",
+   "aliases": [
+    "莱莎",
+    "萊莎",
+    "ライザ",
+    "ryza",
+    "ryza stout"
+   ]
+  },
+  {
+   "work": "原神",
+   "character": "琴",
+   "aliases": [
+    "琴（原神）",
+    "jean（原神）"
+   ],
+   "short_aliases": [
+    "琴",
+    "jean"
+   ],
+   "context": [
+    "原神",
+    "蒙德",
+    "风神",
+    "蒲公英",
+    "西风",
+    "芭芭拉",
+    "旅行者",
+    "琴的",
+    "可莉",
+    "优菈",
+    "温迪",
+    "迪卢克",
+    "丽莎",
+    "安柏",
+    "阿贝多"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "characters": [
+    "古明地恋",
+    "芙兰朵露·斯卡雷特"
+   ],
+   "aliases": [
+    "こいフラ",
+    "koifura"
+   ]
+  },
+  {
+   "work": "东方Project",
+   "characters": [
+    "博丽灵梦",
+    "雾雨魔理沙"
+   ],
+   "aliases": [
+    "灵魔理",
+    "レイマリ"
+   ]
+  },
+  {
+   "work": "Fate/kaleid liner 魔法少女☆伊莉雅",
+   "characters": [
+    "伊莉雅丝菲尔·冯·爱因兹贝伦",
+    "克洛伊·冯·爱因兹贝伦",
+    "美游·艾德费尔特"
+   ],
+   "aliases": [
+    "プリズマ三姉妹",
+    "prisma tri"
+   ]
+  },
+  {
+   "work": "崩坏：星穹铁道",
+   "character": "桂乃芬",
+   "aliases": [
+    "桂乃芬",
+    "桂乃芬",
+    "小桂子",
+    "グイナイフェン",
+    "guinaifen"
+   ]
+  }
+ ]
+}

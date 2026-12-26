@@ -1,0 +1,4 @@
+# 次元柜 · MediaShelf 运行依赖（已验证版本）
+Flask==3.1.3
+pillow==13.0.0
+imageio-ffmpeg==0.8.2

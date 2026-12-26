@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#cfe7cf">
+  <title>小说阅读 · 閉じた恋の瞳</title>
+  <link rel="icon" type="image/png" href="/static/favicon.png?v=avatar2">
+  <link rel="stylesheet" href="/static/novel.css">
+</head>
+<body>
+  <header class="nbar" id="novelBar">
+    <div class="nbar-inner">
+      <div class="nbar-left">
+        <a class="nbtn nbtn-back" href="/" title="返回收藏柜" aria-label="返回收藏柜">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+          <span class="nbtn-label">收藏柜</span>
+        </a>
+        <div class="ntitles">
+          <div class="ntitle" id="novelTitle">正在载入小说…</div>
+          <div class="nmeta" id="novelMeta">TXT 阅读</div>
+        </div>
+      </div>
+      <div class="nbar-right" role="toolbar" aria-label="阅读控制">
+        <div class="font-ctl" role="group" aria-label="字号调整">
+          <button type="button" class="nbtn" id="fontMinus" title="减小字号（-）" aria-label="减小字号" disabled>A−</button>
+          <span class="font-val" id="fontLabel" title="当前字号" aria-live="polite">18px</span>
+          <button type="button" class="nbtn" id="fontPlus" title="增大字号（+）" aria-label="增大字号" disabled>A+</button>
+        </div>
+        <button type="button" class="nbtn nbtn-bookmark" id="bookmarkToggle" aria-pressed="false" title="把当前位置加入书签（B）" disabled>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-4-6 4Z"/></svg>
+          <span id="bookmarkToggleText">加书签</span>
+        </button>
+        <button type="button" class="nbtn nbtn-list" id="bookmarksBtn" aria-expanded="false" aria-controls="bmPanel" title="查看书签列表" disabled>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h9"/><path d="M17 15v6l3-2 3 2v-6"/></svg>
+          <span>书签</span>
+          <span class="ncount" id="bookmarkCount">0</span>
+        </button>
+      </div>
+    </div>
+    <div class="nprogress" aria-hidden="true"><i id="progressBar"></i></div>
+  </header>
+
+  <main class="novel-shell" id="novelShell" hidden>
+    <article class="novel-paper" id="novelPaper" aria-label="小说正文">
+      <header class="novel-paper-head">
+        <h1 class="novel-paper-title" id="paperTitle"></h1>
+        <div class="novel-paper-rule" aria-hidden="true"><span></span></div>
+        <div class="novel-paper-sub" id="paperSub"></div>
+      </header>
+      <div class="novel-text" id="novelText"></div>
+      <div class="novel-end" id="novelEnd" hidden><span>全文完</span></div>
+    </article>
+    <footer class="novel-foot">閉じた恋の瞳 · 小说阅读</footer>
+  </main>
+
+  <div class="resume-tip" id="resumeTip" hidden role="status">
+    <span id="resumeText">已回到上次阅读的位置</span>
+    <button type="button" id="resumeTop">回到开头</button>
+    <button type="button" class="resume-x" id="resumeClose" title="关闭提示" aria-label="关闭提示">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+
+  <div class="novel-boot" id="boot">
+    <span class="nspinner" aria-hidden="true"></span>
+    <span id="bootText">正在载入小说…</span>
+  </div>
+
+  <div class="novel-error" id="errorBox" hidden>
+    <div class="novel-error-icon" aria-hidden="true">!</div>
+    <h1 id="errorTitle">无法打开这本小说</h1>
+    <p id="errorText"></p>
+    <a class="novel-error-link" href="/">返回收藏柜</a>
+  </div>
+
+  <div class="bm-backdrop" id="bmBackdrop" hidden></div>
+  <aside class="bm-panel" id="bmPanel" hidden aria-label="书签列表" aria-hidden="true">
+    <div class="bm-head">
+      <div>
+        <div class="bm-title">书签</div>
+        <div class="bm-sub" id="bmSub">还没有书签</div>
+      </div>
+      <button type="button" class="nbtn nbtn-icon" id="bmClose" title="关闭书签（Esc）" aria-label="关闭书签">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="bm-list" id="bmList"></div>
+    <div class="bm-foot">书签只保存在这台电脑的浏览器里，不会上传；清空浏览器数据会一并清除。</div>
+  </aside>
+
+  <div class="ntoast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/static/novel.js"></script>
+</body>
+</html>

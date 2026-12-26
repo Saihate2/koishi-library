@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#323639">
+  <title>在线阅读 · 閉じた恋の瞳</title>
+  <link rel="icon" type="image/png" href="/static/favicon.png?v=avatar2">
+  <link rel="stylesheet" href="/static/reader.css">
+</head>
+<body class="fit-mode">
+  <header class="rbar" id="readerBar">
+    <div class="rbar-left">
+      <button type="button" class="rbtn rbtn-text rbar-thumbs" id="thumbsBtn" aria-pressed="false" title="页面缩略图：浏览全部页面，点缩略图跳到那一页" aria-label="页面缩略图">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></svg>
+        <span class="rbtn-label">缩略图</span>
+      </button>
+      <div class="rbar-titles">
+        <div class="rbar-title" id="readerTitle">正在载入本子…</div>
+        <div class="rbar-meta" id="readerMeta"></div>
+      </div>
+    </div>
+    <div class="rbar-center" title="当前页码 / 总页数（输入页码后回车跳转）">
+      <input type="text" class="page-input" id="pageInput" inputmode="numeric" autocomplete="off" spellcheck="false" maxlength="6" value="1" aria-label="当前页码，输入页码后按回车跳转">
+      <span class="rbar-slash">/</span><span id="pageTotal">–</span>
+    </div>
+    <div class="rbar-right" role="toolbar" aria-label="阅读控制">
+      <button type="button" class="rbtn" id="zoomOut" title="缩小（-）" aria-label="缩小">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+      </button>
+      <span class="zoom-label" id="zoomLabel" aria-live="polite" title="当前显示比例">适应屏幕</span>
+      <button type="button" class="rbtn" id="zoomIn" title="放大（+）" aria-label="放大">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+      </button>
+      <span class="rbar-sep" aria-hidden="true"></span>
+      <button type="button" class="rbtn rbtn-text is-active" id="fitBtn" aria-pressed="true" title="适应屏幕，小图不放大（0）">适应屏幕</button>
+      <button type="button" class="rbtn rbtn-text" id="actualBtn" aria-pressed="false" title="原尺寸 100%（1）">原尺寸</button>
+    </div>
+  </header>
+  <div class="rbar-progress" aria-hidden="true"><i id="scrollBar"></i></div>
+
+  <section class="thumbs-panel" id="thumbsPanel" hidden aria-label="页面缩略图">
+    <div class="thumbs-head">
+      <div class="thumbs-head-title">
+        <span class="thumbs-title">页面缩略图</span>
+        <span class="thumbs-count" id="thumbsCount"></span>
+      </div>
+      <div class="thumbs-head-actions">
+        <a class="rbtn rbtn-text thumbs-home" href="/" title="返回收藏柜">返回收藏柜</a>
+        <button type="button" class="rbtn" id="thumbsClose" title="关闭缩略图（Esc）" aria-label="关闭缩略图">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="thumbs-scroll" id="thumbsScroll" tabindex="-1">
+      <div class="thumbs-grid" id="thumbsGrid"></div>
+      <div class="thumbs-more" id="thumbsMore" hidden>
+        <span id="thumbsMoreText">继续下滑加载更多缩略图…</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="reader-boot" id="boot">
+    <span class="rspinner" aria-hidden="true"></span>
+    <span>正在载入本子…</span>
+  </div>
+
+  <div class="reader-error" id="errorBox" hidden>
+    <div class="reader-error-icon" aria-hidden="true">!</div>
+    <h1 id="errorTitle">无法打开这本本子</h1>
+    <p id="errorText"></p>
+    <a class="reader-error-link" href="/">返回收藏柜</a>
+  </div>
+
+  <main class="reader-pages" id="pages" aria-label="本子页面"></main>
+
+  <div class="reader-sentinel" id="sentinel" hidden>
+    <span class="rspinner rspinner-sm" id="moreSpin" aria-hidden="true"></span>
+    <span id="sentinelText"></span>
+    <a href="/" class="reader-end-link" id="endLink" hidden>返回收藏柜</a>
+  </div>
+
+  <script src="/static/reader.js"></script>
+</body>
+</html>
