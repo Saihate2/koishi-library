@@ -86,6 +86,7 @@
     modal: { type: null, id: null, className: '', onClose: null },
     modalReturn: null,
     tagModal: null,
+    tagPageOpen: false,
     tagGroupExpanded: new Set(),
     tagGroupCollapsed: new Set(),
     tagMultiMode: false,
@@ -124,6 +125,12 @@
     tagMultiBtn: $('tagMultiBtn'),
     tagAnyBtn: $('tagAnyBtn'),
     tagSection: $('tagSection'),
+    tagPageBtn: $('tagPageBtn'),
+    tagPage: $('tagPage'),
+    tagPageBody: $('tagPageBody'),
+    tagPageSub: $('tagPageSub'),
+    tagPageScroll: $('tagPageScroll'),
+    tagPageBack: $('tagPageBack'),
     sideScroll: document.querySelector('.side-scroll'),
     jumpTagsBtn: $('jumpTagsBtn'),
     sourceCount: $('sourceCount'),
@@ -1007,7 +1014,10 @@
     if (!els.confirmRoot.firstElementChild) document.body.classList.remove('modal-open');
     if (cb) cb();
     if (prevType === 'detail') popoverState.itemId = null;
-    if (prevType === 'tag-library' && backTo === 'tags') openTagManager();
+    if (prevType === 'tag-library' && backTo === 'tags') {
+      if (ui.tagPageOpen) renderTagManagerModal({ focusSearch: true });
+      else openTagPage();
+    }
   }
 
   function modalHeader(title, desc, { close = true } = {}) {
@@ -1713,6 +1723,7 @@
       filterGroup: 'all',
       query: '',
       visibleLimit: 80,
+      usage: 'all',
       editingId: null,
       editingName: '',
       paletteFor: null,
@@ -1728,23 +1739,41 @@
     const tm = ui.tagModal;
     const grouped = groupTags(state.tags);
     const filter = tm.filterGroup || 'all';
+    const usage = tm.usage || 'all';
     const q = (tm.query || '').trim().toLowerCase();
     const limit = tm.visibleLimit || 80;
     const tabs = ['all', ...TAG_GROUPS].map((g) => {
       const label = g === 'all' ? '全部' : TAG_GROUP_LABEL[g];
       const count = g === 'all' ? state.tags.length : grouped[g].length;
-      return `<button type="button" class="level-tab ${filter === g ? 'active' : ''}" data-action="tag-filter-group" data-group="${g}">${g === 'all' ? label : `${tagLevelBadge(g, { small: true })}${label}`}<span class="level-tab-count">${count}</span></button>`;
+      return `<button type="button" class="level-tab ${filter === g ? 'active' : ''}" data-action="tag-filter-group" data-group="${g}">${g === 'all' ? label : `${tagLevelBadge(g, { small: true })}${label}`}<span class="level-tab-count">${count.toLocaleString()}</span></button>`;
     }).join('');
 
     const groupsToShow = filter === 'all' ? TAG_GROUPS : [filter];
+    const baseByGroup = {};
+    let baseTotal = 0;
+    let usedTotal = 0;
+    for (const g of groupsToShow) {
+      let list = grouped[g];
+      if (q) list = list.filter((t) => t.name.toLowerCase().includes(q) || TAG_GROUP_LABEL[g].includes(q));
+      baseByGroup[g] = list;
+      baseTotal += list.length;
+      for (const t of list) if ((t.item_count || 0) > 0) usedTotal += 1;
+    }
+    const unusedTotal = baseTotal - usedTotal;
+    const usageBtn = (key, label, count) => `<button type="button" class="usage-pill ${usage === key ? 'active' : ''}" data-action="tag-usage-filter" data-usage="${key}" aria-pressed="${usage === key}">${label}<span>${count.toLocaleString()}</span></button>`;
+    const usageHtml = `<div class="tag-usage-row">
+      <span class="tag-usage-label">使用情况</span>
+      <div class="tag-usage-pills" role="group" aria-label="按使用情况筛选">${usageBtn('all', '全部', baseTotal)}${usageBtn('used', '有作品', usedTotal)}${usageBtn('unused', '未使用', unusedTotal)}</div>
+      <span class="tag-usage-note">未使用的标签删除时无需确认</span>
+    </div>`;
+
     let remaining = limit;
     let matchedTotal = 0;
     let shownTotal = 0;
     const sections = groupsToShow.map((g) => {
-      let list = grouped[g];
-      if (q) {
-        list = list.filter((t) => t.name.toLowerCase().includes(q) || TAG_GROUP_LABEL[g].includes(q));
-      }
+      let list = baseByGroup[g];
+      if (usage === 'used') list = list.filter((t) => (t.item_count || 0) > 0);
+      else if (usage === 'unused') list = list.filter((t) => !(t.item_count || 0));
       const groupTotal = list.length;
       matchedTotal += groupTotal;
       if (!groupTotal) return '';
@@ -1766,19 +1795,19 @@
             </select>
             <span class="tag-row-count">${t.item_count || 0} 件</span>
             ${editing ? '' : `<button type="button" class="icon-btn" data-action="edit-tag" data-tag-id="${t.id}" title="重命名" aria-label="重命名 ${esc(t.name)}">${icon('i-edit')}</button>`}
-            <button type="button" class="icon-btn danger" data-action="delete-tag" data-tag-id="${t.id}" title="删除标签" aria-label="删除标签 ${esc(t.name)}">${icon('i-trash')}</button>
+            <button type="button" class="icon-btn danger" data-action="delete-tag" data-tag-id="${t.id}" title="${(t.item_count || 0) ? '删除标签' : '删除未使用标签（无需确认）'}" aria-label="删除标签 ${esc(t.name)}">${icon('i-trash')}</button>
           </div>
           ${paletteOpen ? `<div class="tag-palette-row"><span class="tag-palette-label">标签颜色</span>${swatchButtons(TAG_COLORS, { active: t.color, action: 'set-tag-color', large: true, tagId: t.id })}</div>` : ''}
         </div>`;
       }).join('');
       const shownNote = groupTotal > take.length ? `（已显示 ${take.length}）` : '';
       return `<div class="tag-manager-group">
-        <div class="tag-manager-group-head">${tagLevelBadge(g)}<span class="tm-group-name">${TAG_GROUP_LABEL[g]}</span><span class="tm-group-sub">第 ${TAG_GROUP_LEVEL[g]} 类 · ${groupTotal} 个匹配${shownNote}</span></div>
+        <div class="tag-manager-group-head">${tagLevelBadge(g)}<span class="tm-group-name">${TAG_GROUP_LABEL[g]}</span><span class="tm-group-sub">第 ${TAG_GROUP_LEVEL[g]} 类 · ${groupTotal.toLocaleString()} 个匹配${shownNote}</span></div>
         <div class="tag-section-list">${rows}</div>
       </div>`;
     }).join('');
     const moreHtml = matchedTotal > shownTotal
-      ? `<div class="tag-list-more"><span>已显示 ${shownTotal} / ${matchedTotal} 个标签</span><button type="button" class="btn btn-ghost btn-sm" data-action="tag-manager-more">再显示 ${Math.min(80, matchedTotal - shownTotal)} 个</button></div>`
+      ? `<div class="tag-list-more"><span>已显示 ${shownTotal.toLocaleString()} / ${matchedTotal.toLocaleString()} 个标签</span><button type="button" class="btn btn-ghost btn-sm" data-action="tag-manager-more">再显示 ${Math.min(80, matchedTotal - shownTotal).toLocaleString()} 个</button></div>`
       : '';
 
     const groupBtns = TAG_GROUPS.map((g) => `<button type="button" class="group-pill ${tm.newGroup === g ? 'active' : ''}" style="--gc:${TAG_GROUP_PALETTE[g][0]}" data-action="new-tag-group" data-group="${g}" role="radio" aria-checked="${tm.newGroup === g}">${tagLevelBadge(g, { small: true })}${TAG_GROUP_LABEL[g]}</button>`).join('');
@@ -1791,18 +1820,24 @@
     if (!state.tags.length) {
       listHtml = `<div class="tags-empty">还没有标签。<br>可在上方新建，或点击右上角「nhentai 标签库」导入全量标签。</div>`;
     } else if (!matchedTotal) {
-      listHtml = `<div class="tags-empty">没有匹配「${esc(tm.query || '')}」的标签。</div>`;
+      let empty = `没有匹配「${esc(tm.query || '')}」的标签。`;
+      if (!q) {
+        if (usage === 'used') empty = '当前分类下还没有被使用的标签。';
+        else if (usage === 'unused') empty = '当前分类下没有未使用的标签。';
+        else empty = '没有符合条件的标签。';
+      }
+      listHtml = `<div class="tags-empty">${empty}</div>`;
     } else {
       listHtml = `<div class="tag-list">${sections}${moreHtml}</div>`;
     }
 
-    return `${modalHeader('标签管理', '标签按 nhentai 分类整理：① 作者 → ② 角色 → ③ 行为，另有 ④ 原作 / ⑤ 社团，可叠加筛选；内置 65,000+ 全量离线标签。')}
-      <div class="modal-body">
+    return `
         <div class="tag-manager-bar">
           <div class="level-tabs" role="tablist" aria-label="按分类筛选标签">${tabs}</div>
           <button type="button" class="btn btn-soft btn-sm" data-action="open-tag-library">${icon('i-archive')}nhentai 标签库</button>
         </div>
-        <label class="lib-search tm-search">${icon('i-search')}<input id="tagManagerSearch" type="search" placeholder="搜索全部 ${state.tags.length} 个标签（名称或分类）…" value="${esc(tm.query || '')}" autocomplete="off" spellcheck="false" aria-label="搜索标签"></label>
+        <label class="lib-search tm-search">${icon('i-search')}<input id="tagManagerSearch" type="search" placeholder="搜索全部 ${state.tags.length.toLocaleString()} 个标签（名称或分类）…" value="${esc(tm.query || '')}" autocomplete="off" spellcheck="false" aria-label="搜索标签"></label>
+        ${usageHtml}
         <div class="tag-create-box">
           <div class="tag-create-groups" role="radiogroup" aria-label="新标签分类">${groupBtns}</div>
           <div class="tag-create-row">
@@ -1811,19 +1846,30 @@
             <button type="button" class="btn btn-primary btn-sm" data-action="create-tag">${icon('i-plus')}新建</button>
           </div>
         </div>
-        ${listHtml}
-      </div>`;
+        ${listHtml}`;
+  }
+
+  function tagPageRoot() {
+    return ui.tagPageOpen && els.tagPageBody ? els.tagPageBody : els.modalRoot;
+  }
+
+  function updateTagPageSub() {
+    if (!els.tagPageSub) return;
+    const total = state.tags.length;
+    const used = state.tags.reduce((n, t) => n + ((t.item_count || 0) > 0 ? 1 : 0), 0);
+    els.tagPageSub.textContent = `共 ${total.toLocaleString()} 个标签 · 有作品 ${used.toLocaleString()} · 未使用 ${(total - used).toLocaleString()} · 未使用的标签删除时无需确认`;
   }
 
   function renderTagManagerModal({ focusNew = false, focusSearch = false } = {}) {
-    if (!ui.tagModal || ui.modal.type !== 'tags') return;
-    setModalContent(tagManagerHtml(), 'modal-wide');
+    if (!ui.tagModal || !ui.tagPageOpen || !els.tagPageBody) return;
+    els.tagPageBody.innerHTML = tagManagerHtml();
+    updateTagPageSub();
     let focusSel = null;
     if (ui.tagModal.editingId != null) focusSel = '.tag-edit-input';
     else if (focusNew) focusSel = '#newTagNameInput';
     else if (focusSearch) focusSel = '#tagManagerSearch';
     if (focusSel) {
-      const input = els.modalRoot.querySelector(focusSel);
+      const input = els.tagPageBody.querySelector(focusSel);
       if (input) {
         input.focus();
         input.setSelectionRange(input.value.length, input.value.length);
@@ -1831,18 +1877,39 @@
     }
   }
 
+  function openTagPage({ focusSearch = true } = {}) {
+    if (!els.tagPage) return;
+    const wasOpen = ui.tagPageOpen;
+    if (!ui.tagModal) ui.tagModal = newTagModalState();
+    ui.tagPageOpen = true;
+    els.tagPage.hidden = false;
+    document.body.classList.add('tag-page-open');
+    if (els.tagPageScroll && !wasOpen) els.tagPageScroll.scrollTop = 0;
+    renderTagManagerModal({ focusSearch: !wasOpen && focusSearch });
+    if (!wasOpen && focusSearch) {
+      setTimeout(() => {
+        if (!ui.tagPageOpen) return;
+        const input = els.tagPageBody.querySelector('#tagManagerSearch');
+        if (input) input.focus();
+      }, 70);
+    }
+  }
+
+  function closeTagPage() {
+    if (!ui.tagPageOpen) return;
+    ui.tagPageOpen = false;
+    ui.tagModal = null;
+    if (els.tagPage) els.tagPage.hidden = true;
+    document.body.classList.remove('tag-page-open');
+  }
+
   function openTagManager() {
-    ui.tagModal = newTagModalState();
-    openModal(tagManagerHtml(), { type: 'tags', className: 'modal-wide' });
-    setTimeout(() => {
-      const input = els.modalRoot.querySelector('#newTagNameInput');
-      if (input) input.focus();
-    }, 80);
+    openTagPage();
   }
 
   async function createTagFromManager() {
     const tm = ui.tagModal;
-    const input = els.modalRoot.querySelector('#newTagNameInput');
+    const input = tagPageRoot().querySelector('#newTagNameInput');
     if (!tm || !input) return;
     tm.newNameDraft = input.value;
     const name = normalizeTagName(input.value);
@@ -1862,6 +1929,7 @@
       const gCount = state.tags.filter((t) => tagGroupOf(t) === group).length + 1;
       tm.newColor = tagGroupColor(group, gCount);
       await loadLibrary({ silent: true });
+      if (ui.tagPageScroll) ui.tagPageScroll.scrollTop = 0;
       renderTagManagerModal({ focusNew: true });
       showToast(`已在「${TAG_GROUP_LABEL[group]}」创建标签「${res.tag.name}」`, 'success', 2300);
     } catch (err) {
@@ -1873,7 +1941,7 @@
   async function saveTagEdit() {
     const tm = ui.tagModal;
     if (!tm || tm.editingId == null) return;
-    const input = els.modalRoot.querySelector('.tag-edit-input');
+    const input = tagPageRoot().querySelector('.tag-edit-input');
     const name = normalizeTagName(input ? input.value : tm.editingName);
     if (!name) {
       showToast('标签名称不能为空', 'info', 2000);
@@ -1896,15 +1964,16 @@
   async function deleteTag(tagId) {
     const tag = state.tags.find((t) => t.id === tagId);
     if (!tag) return;
-    const confirmed = await askConfirm({
-      title: `删除标签「${tag.name}」？`,
-      message: tag.item_count
-        ? `有 ${tag.item_count} 件藏品使用了这个标签。删除后只会解除这些标记，藏品和文件都不会受影响。`
-        : '这个标签还没有被任何藏品使用，删除后无法恢复。',
-      confirmText: '删除标签',
-      danger: true,
-    });
-    if (!confirmed) return;
+    const used = Number(tag.item_count) || 0;
+    if (used > 0) {
+      const confirmed = await askConfirm({
+        title: `删除标签「${tag.name}」？`,
+        message: `有 ${used} 件藏品使用了这个标签。删除后只会解除这些标记，藏品和文件都不会受影响。`,
+        confirmText: '删除标签',
+        danger: true,
+      });
+      if (!confirmed) return;
+    }
     try {
       await api(`/api/tags/${tagId}`, { method: 'DELETE' });
       state.activeTags.delete(tagId);
@@ -1913,8 +1982,14 @@
         if (ui.tagModal.paletteFor === tagId) ui.tagModal.paletteFor = null;
       }
       await loadLibrary({ silent: true });
-      if (ui.modal.type === 'tags') renderTagManagerModal();
-      showToast(`已删除标签「${tag.name}」，藏品不受影响`, 'success', 2600);
+      if (ui.tagPageOpen) renderTagManagerModal();
+      showToast(
+        used > 0
+          ? `已删除标签「${tag.name}」，藏品不受影响`
+          : `已删除未使用的标签「${tag.name}」`,
+        'success',
+        2600
+      );
     } catch (err) {
       showToast(err.message || '删除标签失败', 'error');
     }
@@ -3680,7 +3755,7 @@
         return;
       }
       if (e.target.closest('[data-open-tag-manager]')) {
-        openTagManager();
+        openTagPage();
         return;
       }
       if (e.target.closest('[data-open-tag-library]')) {
@@ -3692,7 +3767,9 @@
     });
     els.tagMultiBtn.addEventListener('click', toggleTagMultiMode);
     if (els.tagAnyBtn) els.tagAnyBtn.addEventListener('click', toggleTagAnyMode);
-    els.manageTagsBtn.addEventListener('click', openTagManager);
+    els.manageTagsBtn.addEventListener('click', () => openTagPage());
+    if (els.tagPageBtn) els.tagPageBtn.addEventListener('click', () => openTagPage());
+    if (els.tagPageBack) els.tagPageBack.addEventListener('click', closeTagPage);
     els.sourcesBtn.addEventListener('click', openSourcesModal);
     if (els.jumpTagsBtn) {
       els.jumpTagsBtn.addEventListener('click', () => {
@@ -3874,6 +3951,17 @@
       ui.composing = false;
       onModalInput({ target: e.target });
     }, true);
+    if (els.tagPage) {
+      els.tagPage.addEventListener('click', onModalClick);
+      els.tagPage.addEventListener('keydown', onModalKeydown);
+      els.tagPage.addEventListener('input', onModalInput);
+      els.tagPage.addEventListener('change', onModalChange);
+      els.tagPage.addEventListener('compositionstart', () => { ui.composing = true; }, true);
+      els.tagPage.addEventListener('compositionend', (e) => {
+        ui.composing = false;
+        onModalInput({ target: e.target });
+      }, true);
+    }
 
     // Popover
     els.popoverRoot.addEventListener('click', async (e) => {
@@ -3942,6 +4030,10 @@
           closeModal();
           return;
         }
+        if (ui.tagPageOpen) {
+          closeTagPage();
+          return;
+        }
         if (ui.selectMode) {
           setSelectMode(false);
           return;
@@ -3957,6 +4049,14 @@
       }
       if (e.key === '/' && !isEditable(e.target) && !els.modalRoot.firstElementChild && !els.confirmRoot.firstElementChild) {
         e.preventDefault();
+        if (ui.tagPageOpen) {
+          const tagSearch = els.tagPageBody ? els.tagPageBody.querySelector('#tagManagerSearch') : null;
+          if (tagSearch) {
+            tagSearch.focus();
+            tagSearch.select();
+          }
+          return;
+        }
         setTopbarHidden(false);
         ui.mainScrollAccum = 0;
         els.searchInput.focus();
@@ -3976,7 +4076,9 @@
       return;
     }
     const el = e.target.closest('[data-action]');
-    if (!el || !els.modalRoot.contains(el)) return;
+    const inModal = el && els.modalRoot.contains(el);
+    const inTagPage = el && els.tagPage && els.tagPage.contains(el);
+    if (!el || (!inModal && !inTagPage)) return;
     const action = el.dataset.action;
     const id = el.dataset.id ? Number(el.dataset.id) : null;
 
@@ -4083,7 +4185,7 @@
         break;
       case 'new-tag-group': {
         if (!ui.tagModal) break;
-        const input = els.modalRoot.querySelector('#newTagNameInput');
+        const input = tagPageRoot().querySelector('#newTagNameInput');
         if (input) ui.tagModal.newNameDraft = input.value;
         const group = TAG_GROUP_LABEL[el.dataset.group] ? el.dataset.group : 'act';
         ui.tagModal.newGroup = group;
@@ -4093,16 +4195,28 @@
       }
       case 'tag-filter-group': {
         if (!ui.tagModal) break;
-        const input = els.modalRoot.querySelector('#newTagNameInput');
+        const input = tagPageRoot().querySelector('#newTagNameInput');
         if (input) ui.tagModal.newNameDraft = input.value;
         ui.tagModal.filterGroup = el.dataset.group || 'all';
         ui.tagModal.visibleLimit = 80;
+        if (els.tagPageScroll) els.tagPageScroll.scrollTop = 0;
+        renderTagManagerModal();
+        break;
+      }
+      case 'tag-usage-filter': {
+        if (!ui.tagModal) break;
+        const input = tagPageRoot().querySelector('#newTagNameInput');
+        if (input) ui.tagModal.newNameDraft = input.value;
+        const usage = el.dataset.usage;
+        ui.tagModal.usage = ['all', 'used', 'unused'].includes(usage) ? usage : 'all';
+        ui.tagModal.visibleLimit = 80;
+        if (els.tagPageScroll) els.tagPageScroll.scrollTop = 0;
         renderTagManagerModal();
         break;
       }
       case 'tag-manager-more': {
         if (!ui.tagModal) break;
-        const input = els.modalRoot.querySelector('#newTagNameInput');
+        const input = tagPageRoot().querySelector('#newTagNameInput');
         if (input) ui.tagModal.newNameDraft = input.value;
         ui.tagModal.visibleLimit = (ui.tagModal.visibleLimit || 80) + 80;
         renderTagManagerModal();
@@ -4307,7 +4421,7 @@
         break;
       case 'new-tag-color': {
         if (!ui.tagModal) break;
-        const input = els.modalRoot.querySelector('#newTagNameInput');
+        const input = tagPageRoot().querySelector('#newTagNameInput');
         if (input) ui.tagModal.newNameDraft = input.value;
         ui.tagModal.newColor = el.dataset.color;
         renderTagManagerModal({ focusNew: true });
@@ -4339,7 +4453,7 @@
       case 'toggle-tag-palette': {
         if (!ui.tagModal) break;
         const tagId = Number(el.dataset.tagId);
-        const input = els.modalRoot.querySelector('#newTagNameInput');
+        const input = tagPageRoot().querySelector('#newTagNameInput');
         if (input) ui.tagModal.newNameDraft = input.value;
         ui.tagModal.paletteFor = ui.tagModal.paletteFor === tagId ? null : tagId;
         renderTagManagerModal();
@@ -4459,11 +4573,11 @@
         try {
           await api(`/api/tags/${tagId}`, { method: 'PATCH', body: { group } });
           await loadLibrary({ silent: true });
-          if (ui.modal.type === 'tags') renderTagManagerModal();
+          if (ui.tagPageOpen) renderTagManagerModal();
           showToast(`已移动到「${TAG_GROUP_LABEL[group]}」层级`, 'success', 2000);
         } catch (err) {
           showToast(err.message || '切换标签层级失败', 'error');
-          if (ui.modal.type === 'tags') renderTagManagerModal();
+          if (ui.tagPageOpen) renderTagManagerModal();
         }
       })();
     }
@@ -4516,8 +4630,9 @@
     if (t.id === 'tagManagerSearch' && ui.tagModal) {
       ui.tagModal.query = t.value;
       ui.tagModal.visibleLimit = 80;
-      const n = els.modalRoot.querySelector('#newTagNameInput');
+      const n = tagPageRoot().querySelector('#newTagNameInput');
       if (n) ui.tagModal.newNameDraft = n.value;
+      if (els.tagPageScroll) els.tagPageScroll.scrollTop = 0;
       renderTagManagerModal({ focusSearch: true });
       return;
     }

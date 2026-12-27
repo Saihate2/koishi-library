@@ -64,7 +64,7 @@
 
         <section class="side-section" id="tagSection">
           <div class="side-label-row">
-            <span class="side-label">标签</span>
+            <button type="button" class="side-label side-label-btn" id="tagPageBtn" title="打开标签编辑页面（查找 / 添加 / 删除标签）" aria-label="标签：打开标签编辑页面">标签</button>
             <span class="tag-mode-group" role="group" aria-label="标签筛选模式">
               <button type="button" class="text-btn tag-multi-toggle" id="tagMultiBtn" aria-pressed="false" title="多选（交集）：开启后点击标签可叠加筛选，显示同时包含多个标签的作品">多选</button>
               <button type="button" class="text-btn tag-multi-toggle tag-any-toggle" id="tagAnyBtn" aria-pressed="false" title="复选（并集）：开启后点击标签可叠加筛选，显示包含其中任意一个标签的作品">复选</button>
@@ -179,6 +179,22 @@
       <footer class="main-foot">閉じた恋の瞳 · 所有数据只保存在这台电脑上</footer>
     </main>
   </div>
+
+  <section class="tag-page" id="tagPage" hidden aria-label="标签编辑页面">
+    <header class="tag-page-head">
+      <button type="button" class="btn btn-ghost btn-sm tag-page-back" id="tagPageBack" title="返回收藏柜（Esc）">
+        <svg class="icon icon-back" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+        <span>收藏柜</span>
+      </button>
+      <div class="tag-page-heading">
+        <h1>标签编辑</h1>
+        <p id="tagPageSub"></p>
+      </div>
+    </header>
+    <div class="tag-page-scroll" id="tagPageScroll">
+      <div class="tag-page-inner" id="tagPageBody"></div>
+    </div>
+  </section>
 
   <div id="modalRoot"></div>
   <div id="confirmRoot"></div>
