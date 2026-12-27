@@ -103,6 +103,8 @@
     detailTagPicker: null,
     pendingCoverItemId: null,
     openingIds: new Set(),
+    regeneratingCoverId: null,
+    scrollLockUntil: 0,
     pollTimer: null,
     pollBusy: false,
     lastPollRefresh: 0,
@@ -1300,6 +1302,11 @@
     const primaryIcon = item.category === 'video' ? 'i-play' : item.category === 'comic' ? 'i-book' : 'i-folder-open';
     const revealBtn = isGame ? '' : `<button type="button" class="btn btn-ghost" data-action="reveal-item" data-id="${item.id}">${icon('i-external')}在文件夹中显示</button>`;
     const coverLabel = item.has_cover ? '更换封面' : '添加封面';
+    const canRegenerateCover = item.category === 'video' && !item.has_custom_cover;
+    const regenerateBusy = ui.regeneratingCoverId === item.id;
+    const regenerateBtn = canRegenerateCover
+      ? `<button type="button" class="btn btn-ghost btn-sm" data-action="detail-cover-regenerate" ${regenerateBusy ? 'disabled' : ''} title="从视频其他时间点重新截取一帧，避开黑屏画面">${icon('i-refresh')}${regenerateBusy ? '正在重新生成…' : '重新生成封面'}</button>`
+      : '';
     const fitCover = !!item.has_custom_cover && !!item.has_cover;
     const detailCoverSrc = `/api/items/${item.id}/cover?v=${item.cover_version}`;
 
@@ -1318,6 +1325,7 @@
           </div>
           <div class="detail-cover-actions">
             <button type="button" class="btn btn-soft btn-sm" data-action="detail-cover-upload">${icon('i-upload')}${coverLabel}</button>
+            ${regenerateBtn}
             ${item.has_custom_cover ? `<button type="button" class="btn btn-ghost btn-sm" data-action="detail-cover-reset">${icon('i-refresh')}${isGame ? '移除封面' : '恢复自动封面'}</button>` : ''}
           </div>
           <div class="detail-section-title">${icon('i-folder')}位置</div>
@@ -2138,6 +2146,10 @@
   function setSelectMode(on) {
     const next = !!on;
     if (next === ui.selectMode) return;
+    // Showing / hiding the sticky select bar inserts / removes ~66px above the
+    // grid. Browsers compensate with scroll anchoring, so we lock the scroll
+    // tracker briefly to keep the header state and avoid any jump to the top.
+    ui.scrollLockUntil = performance.now() + 350;
     ui.selectMode = next;
     if (!next) state.selectedIds.clear();
     els.grid.classList.toggle('select-mode', next);
@@ -2147,7 +2159,14 @@
     els.batchSelectBtn.innerHTML = `${icon(next ? 'i-x' : 'i-check')}<span>${next ? '退出多选' : '批量加/减标签'}</span>`;
     updateSelectUI();
     renderGrid();
-    if (next && els.main.scrollTop > 60) els.main.scrollTop = 0;
+    // Keep the current scroll position so browsing a long grid does not jump
+    // back to the top when entering multi-select mode.
+    const settleScroll = () => {
+      ui.mainScrollLastY = els.main.scrollTop || 0;
+      ui.mainScrollAccum = 0;
+    };
+    requestAnimationFrame(settleScroll);
+    setTimeout(settleScroll, 120);
   }
 
   function toggleSelectId(id) {
@@ -3480,6 +3499,29 @@
     }
   }
 
+  async function regenerateCoverFor(id) {
+    if (ui.regeneratingCoverId) return;
+    ui.regeneratingCoverId = id;
+    const btn = els.modalRoot.querySelector('[data-action="detail-cover-regenerate"]');
+    if (btn) {
+      btn.disabled = true;
+      btn.innerHTML = `${icon('i-refresh')}正在重新生成…`;
+    }
+    try {
+      const res = await api(`/api/items/${id}/cover/regenerate`, { method: 'POST' });
+      ui.regeneratingCoverId = null;
+      applyItemUpdate(res.item);
+      showToast('已重新截取视频画面并更新封面', 'success', 2600);
+    } catch (err) {
+      ui.regeneratingCoverId = null;
+      if (btn && btn.isConnected) {
+        btn.disabled = false;
+        btn.innerHTML = `${icon('i-refresh')}重新生成封面`;
+      }
+      showToast(err.message || '重新生成封面失败', 'error', 4600);
+    }
+  }
+
   // ==========================================================================
   // Filter actions
   // ==========================================================================
@@ -3963,6 +4005,9 @@
         break;
       case 'detail-cover-reset':
         if (ui.modal.id != null) await resetCoverFor(ui.modal.id);
+        break;
+      case 'detail-cover-regenerate':
+        if (ui.modal.id != null) await regenerateCoverFor(ui.modal.id);
         break;
       case 'detail-title-edit':
         startTitleEdit();
@@ -4495,6 +4540,13 @@
     const y = els.main.scrollTop || 0;
     const dy = y - (ui.mainScrollLastY || 0);
     if (Math.abs(dy) < 0.5) return;
+    if (ui.scrollLockUntil && performance.now() < ui.scrollLockUntil) {
+      // Scroll anchoring from showing/hiding the select bar must not toggle
+      // the auto-hiding header.
+      ui.mainScrollLastY = y;
+      ui.mainScrollAccum = 0;
+      return;
+    }
     ui.mainScrollLastY = y;
     if (y <= 10) {
       ui.mainScrollAccum = 0;

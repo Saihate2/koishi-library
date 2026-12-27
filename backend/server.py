@@ -224,6 +224,11 @@ def create_app(library: Library, static_dir: str) -> Flask:
         item = library.reset_item_cover(item_id)
         return jsonify({"item": item})
 
+    @app.post("/api/items/<int:item_id>/cover/regenerate")
+    def regenerate_cover(item_id: int):
+        item = library.regenerate_item_cover(item_id)
+        return jsonify({"item": item})
+
     @app.get("/api/items/<int:item_id>/novel")
     def item_novel(item_id: int):
         return jsonify(library.get_novel_content(item_id))

@@ -25,7 +25,7 @@ from collections import OrderedDict
 from datetime import datetime
 from typing import Any, Iterable
 
-from PIL import Image, ImageOps, UnidentifiedImageError
+from PIL import Image, ImageOps, ImageStat, UnidentifiedImageError
 
 from .chartags import match_video_filename
 from .db import get_conn, init_database, now_iso
@@ -1038,6 +1038,60 @@ class Library:
             self._bump_revision()
         return self._serialize_single_item(item_id)
 
+    def regenerate_item_cover(self, item_id: int) -> dict[str, Any]:
+        """Capture a fresh, non-black frame from a video file as its cover."""
+        with get_conn(self.db_path) as conn:
+            row = conn.execute("SELECT * FROM items WHERE id = ?", (item_id,)).fetchone()
+        if not row:
+            raise LibraryError("藏品不存在", 404)
+        if row["category"] != "video":
+            raise LibraryError("只有视频支持重新生成封面")
+        path = row["path"] or ""
+        if not path or not os.path.isfile(path):
+            raise LibraryError("视频文件不存在或已被移动，无法重新生成封面", 404)
+        info = self._probe_video(path)
+        duration = info.get("duration")
+        if duration is None:
+            duration = row["duration_sec"]
+        target_name = self._thumb_key("v", int(row["source_id"]), row["rel_path"])
+        os.makedirs(self.thumbs_dir, exist_ok=True)
+        out_path = os.path.join(self.thumbs_dir, target_name)
+        tmp_out = os.path.join(self.thumbs_dir, f".regen_{item_id}_{uuid.uuid4().hex[:8]}.jpg")
+        try:
+            if not self._extract_video_frame(path, duration, tmp_out):
+                raise LibraryError("没能从视频里截到画面，请确认文件可以正常播放", 422)
+            mean, std = self._frame_quality(tmp_out)
+            if mean < 6.0 and std < 3.0:
+                raise LibraryError("视频画面几乎全黑，没有截到可用的封面", 422)
+            os.replace(tmp_out, out_path)
+        finally:
+            if os.path.exists(tmp_out):
+                try:
+                    os.remove(tmp_out)
+                except OSError:
+                    pass
+        old_thumb = row["thumb_file"]
+        width = info.get("width") or row["width"]
+        height = info.get("height") or row["height"]
+        try:
+            with self._write_lock, get_conn(self.db_path) as conn:
+                conn.execute(
+                    """
+                    UPDATE items
+                    SET thumb_file = ?, width = ?, height = ?, duration_sec = ?,
+                        cover_version = cover_version + 1, updated_at = ?
+                    WHERE id = ?
+                    """,
+                    (target_name, width, height, duration, now_iso(), item_id),
+                )
+                conn.commit()
+        except Exception:
+            raise
+        if old_thumb and old_thumb != target_name:
+            self._remove_thumb(old_thumb)
+        self._bump_revision()
+        return self._serialize_single_item(item_id)
+
     # ---------------------------------------------------- video auto tagging
     @staticmethod
     def _video_filename_stem(row: sqlite3.Row) -> str:
@@ -1846,52 +1900,106 @@ class Library:
             info["width"], info["height"] = int(res.group(1)), int(res.group(2))
         return info
 
+    @staticmethod
+    def _frame_quality(path: str) -> tuple[float, float]:
+        """Return (mean luminance, contrast std) of a captured frame."""
+        try:
+            with Image.open(path) as im:
+                gray = im.convert("L")
+                gray.thumbnail((64, 64))
+                stat = ImageStat.Stat(gray)
+                return float(stat.mean[0]), float(stat.stddev[0])
+        except Exception:
+            return 0.0, 0.0
+
+    @staticmethod
+    def _is_usable_frame(mean: float, std: float) -> bool:
+        """Reject black frames, fades-in, and flat single-colour title cards."""
+        if mean < 22.0 or mean > 246.0:
+            return False
+        return std >= 9.0
+
     def _extract_video_frame(self, path: str, duration: float | None, out_path: str) -> bool:
+        """Grab a representative frame, skipping black / flat frames.
+
+        Most videos are fine with a single seek at ~12%; if that frame looks
+        black (fade-ins, black title cards, encoder padding) we keep sampling
+        later timestamps and pick the brightest/most detailed frame instead.
+        """
         exe = _ffmpeg_exe()
         if not exe:
             return False
+        seeks: list[float] = []
         if duration and duration > 0:
-            seek = min(max(duration * 0.12, 0.5), 45.0)
             if duration <= 1.2:
-                seek = 0.0
+                seeks = [0.0]
+            else:
+                for frac in (0.12, 0.22, 0.35, 0.5, 0.65):
+                    # Fast input seeking keeps later samples cheap even on
+                    # long videos, so don't clamp them all to one timestamp.
+                    t = min(max(duration * frac, 0.5), max(duration - 0.3, 0.0))
+                    if not any(abs(t - existing) < 0.25 for existing in seeks):
+                        seeks.append(t)
+                if not any(abs(row_s) < 0.05 for row_s in seeks):
+                    seeks.append(0.0)
         else:
-            seek = 1.0
-        tmp_path = out_path + ".part.jpg"
-        attempts = [seek]
-        if seek != 0.0:
-            attempts.append(0.0)
-        for attempt in attempts:
-            try:
-                if os.path.exists(tmp_path):
-                    os.remove(tmp_path)
-            except OSError:
-                pass
-            cmd = [exe, "-hide_banner", "-loglevel", "error", "-nostdin", "-y"]
-            if attempt > 0:
-                cmd += ["-ss", f"{attempt:.2f}"]
-            cmd += [
-                "-i", path, "-frames:v", "1", "-vf", "scale=640:-2",
-                "-q:v", "4", tmp_path,
-            ]
-            try:
-                proc = subprocess.run(
-                    cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=45,
-                    creationflags=_NO_WINDOW,
-                )
-            except (OSError, subprocess.SubprocessError):
-                continue
-            if proc.returncode == 0 and os.path.exists(tmp_path) and os.path.getsize(tmp_path) > 256:
-                try:
-                    os.replace(tmp_path, out_path)
-                    return True
-                except OSError:
-                    continue
+            seeks = [1.0, 0.0]
+
+        os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
+        tmp_paths: list[str] = []
+        best_path: str | None = None
+        best_score = -1e9
         try:
-            if os.path.exists(tmp_path):
-                os.remove(tmp_path)
-        except OSError:
-            pass
-        return False
+            for idx, attempt in enumerate(seeks):
+                tmp_path = f"{out_path}.part{idx}.jpg"
+                tmp_paths.append(tmp_path)
+                try:
+                    if os.path.exists(tmp_path):
+                        os.remove(tmp_path)
+                except OSError:
+                    pass
+                cmd = [exe, "-hide_banner", "-loglevel", "error", "-nostdin", "-y"]
+                if attempt > 0:
+                    cmd += ["-ss", f"{attempt:.2f}"]
+                cmd += [
+                    "-i", path, "-frames:v", "1", "-vf", "scale=640:-2",
+                    "-q:v", "4", tmp_path,
+                ]
+                try:
+                    proc = subprocess.run(
+                        cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=45,
+                        creationflags=_NO_WINDOW,
+                    )
+                except (OSError, subprocess.SubprocessError):
+                    continue
+                if proc.returncode != 0 or not os.path.exists(tmp_path) or os.path.getsize(tmp_path) <= 256:
+                    continue
+                mean, std = self._frame_quality(tmp_path)
+                score = mean + 0.5 * std
+                if mean > 246.0:
+                    score -= 120.0
+                if std < 6.0:
+                    score -= 60.0
+                if score > best_score:
+                    best_score = score
+                    best_path = tmp_path
+                if self._is_usable_frame(mean, std):
+                    best_path = tmp_path
+                    break
+            if not best_path:
+                return False
+            try:
+                os.replace(best_path, out_path)
+                return True
+            except OSError:
+                return False
+        finally:
+            for tmp_path in tmp_paths:
+                if tmp_path != best_path and os.path.exists(tmp_path):
+                    try:
+                        os.remove(tmp_path)
+                    except OSError:
+                        pass
 
     def _scan_videos(self, source: sqlite3.Row, force_thumbs: bool) -> dict[str, int]:
         source_id = source["id"]
