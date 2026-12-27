@@ -83,20 +83,47 @@ _NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
 def _ffmpeg_exe() -> str | None:
     global _FFMPEG, _FFMPEG_RESOLVED
-    if _FFMPEG_RESOLVED:
+    if _FFMPEG and os.path.exists(_FFMPEG):
         return _FFMPEG
-    _FFMPEG_RESOLVED = True
+    candidates: list[str] = []
     try:
         import imageio_ffmpeg
 
-        exe = imageio_ffmpeg.get_ffmpeg_exe()
-        if exe and os.path.exists(exe):
-            _FFMPEG = exe
-            return _FFMPEG
+        try:
+            exe = imageio_ffmpeg.get_ffmpeg_exe()
+            if exe:
+                candidates.append(exe)
+        except Exception:  # pragma: no cover - optional dependency
+            log.warning("imageio-ffmpeg get_ffmpeg_exe failed, trying bundled binary", exc_info=True)
+        try:
+            import imageio_ffmpeg.binaries as _bins
+
+            bin_dir = os.path.dirname(os.path.abspath(_bins.__file__))
+            for name in sorted(os.listdir(bin_dir)):
+                low = name.lower()
+                if low.startswith("ffmpeg") and (low.endswith(".exe") or "." not in low):
+                    candidates.append(os.path.join(bin_dir, name))
+        except Exception:
+            log.warning("Bundled ffmpeg binary scan failed", exc_info=True)
     except Exception:  # pragma: no cover - optional dependency
         log.warning("imageio-ffmpeg unavailable, falling back to PATH lookup", exc_info=True)
-    _FFMPEG = shutil.which("ffmpeg")
-    return _FFMPEG
+    found = shutil.which("ffmpeg")
+    if found:
+        candidates.append(found)
+    for exe in candidates:
+        try:
+            if exe and os.path.isfile(exe):
+                _FFMPEG = exe
+                _FFMPEG_RESOLVED = True
+                return _FFMPEG
+        except OSError:
+            continue
+    # Never permanently cache a failed lookup: a transient error (for example
+    # an antivirus lock on the first spawn) must not disable capture forever.
+    log.warning("No usable ffmpeg executable found (candidates=%r)", candidates)
+    _FFMPEG = None
+    _FFMPEG_RESOLVED = False
+    return None
 
 
 def natural_key(text: str) -> list:
@@ -1949,6 +1976,7 @@ class Library:
         tmp_paths: list[str] = []
         best_path: str | None = None
         best_score = -1e9
+        last_error = ""
         try:
             for idx, attempt in enumerate(seeks):
                 tmp_path = f"{out_path}.part{idx}.jpg"
@@ -1970,9 +1998,11 @@ class Library:
                         cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=45,
                         creationflags=_NO_WINDOW,
                     )
-                except (OSError, subprocess.SubprocessError):
+                except (OSError, subprocess.SubprocessError) as exc:
+                    last_error = f"spawn failed: {exc}"
                     continue
                 if proc.returncode != 0 or not os.path.exists(tmp_path) or os.path.getsize(tmp_path) <= 256:
+                    last_error = f"ffmpeg rc={proc.returncode} size={os.path.getsize(tmp_path) if os.path.exists(tmp_path) else 'missing'}"
                     continue
                 mean, std = self._frame_quality(tmp_path)
                 score = mean + 0.5 * std
@@ -1987,6 +2017,7 @@ class Library:
                     best_path = tmp_path
                     break
             if not best_path:
+                log.warning("Video frame extraction failed for %s: %s", path, last_error or "no frame")
                 return False
             try:
                 os.replace(best_path, out_path)
